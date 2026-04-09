@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiche 13 — La négociation collective et son objet</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#13141a;--bg2:#1a1c25;--bg3:#20222e;--bg4:#272a38;--surface:#1e2030;--border:#2e3148;--border2:#3a3f60;--text:#e8eaf0;--text-muted:#8b90a8;--text-dim:#5c6080;--blue:#4f8ef7;--blue-dim:#1e2d52;--green:#3ecf8e;--green-dim:#14352a;--red:#f16b6b;--red-dim:#3a1a1a;--amber:#f5a623;--amber-dim:#332312;--purple:#a78bfa;--purple-dim:#231d40;--coral:#f97066;--coral-dim:#3a1a15;--r:10px;--rl:14px;--rs:6px;}
+*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.7;}
+
+/* HEADER */
+.site-header{background:linear-gradient(135deg,#0d0f1a 0%,#1a100d 55%,#201510 100%);border-bottom:1px solid var(--border);padding:2.5rem 2rem 2rem;position:relative;overflow:hidden;}
+.site-header::before{content:'';position:absolute;top:-60px;right:-40px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(249,112,102,.06) 0%,transparent 70%);}
+.header-inner{max-width:880px;margin:0 auto;position:relative;z-index:1;}
+.back-link{display:inline-flex;align-items:center;gap:6px;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);text-decoration:none;margin-bottom:14px;transition:color .2s;}.back-link:hover{color:var(--coral);}
+.header-label{font-family:'Syne',sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--coral);opacity:.85;margin-bottom:8px;}
+.header-title{font-family:'Syne',sans-serif;font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:#fff;line-height:1.15;margin-bottom:6px;}
+.header-sub{font-size:13px;color:var(--text-muted);font-weight:300;}
+
+/* NAV */
+.nav-bar{background:rgba(19,20,26,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:0 2rem;position:sticky;top:0;z-index:100;}
+.nav-inner{max-width:880px;margin:0 auto;display:flex;overflow-x:auto;}
+.nav-link{font-family:'Syne',sans-serif;font-size:12px;font-weight:600;padding:13px 16px;color:var(--text-muted);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;transition:color .2s;letter-spacing:.03em;}
+.nav-link:hover{color:var(--coral);}.nav-link.active{color:var(--coral);border-bottom-color:var(--coral);}
+
+/* MAIN */
+.main{max-width:880px;margin:0 auto;padding:2.5rem 2rem 5rem;}
+
+/* FICHE BLOCKS */
+.fiche{background:var(--surface);border-radius:var(--rl);border:1px solid var(--border);overflow:hidden;margin-bottom:2rem;}
+.fiche-hd{padding:1.4rem 2rem 1.2rem;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:1rem;background:var(--bg3);}
+.fiche-num{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:5px;white-space:nowrap;margin-top:3px;background:var(--coral);color:#1a0800;}
+.fiche-hd h2{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:3px;}
+.fiche-hd p{font-size:13px;color:var(--text-muted);font-weight:300;}
+.fiche-body{padding:2rem;}
+.section{margin-bottom:1.8rem;}.section:last-child{margin-bottom:0;}
+.st{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--border);}
+
+/* CARDS */
+.card{border-radius:var(--r);padding:1rem 1.2rem;border:1px solid var(--border);margin-bottom:10px;background:var(--bg3);}
+.card.coral{background:var(--coral-dim);border-color:rgba(249,112,102,.25);}.card.coral h4{color:#fcb0aa;}
+.card.blue{background:var(--blue-dim);border-color:rgba(79,142,247,.25);}.card.blue h4{color:#9dbffa;}
+.card.green{background:var(--green-dim);border-color:rgba(62,207,142,.25);}.card.green h4{color:#7de8bd;}
+.card.red{background:var(--red-dim);border-color:rgba(241,107,107,.25);}.card.red h4{color:#f5a0a0;}
+.card.amber{background:var(--amber-dim);border-color:rgba(245,166,35,.25);}.card.amber h4{color:#f5c96a;}
+.card.purple{background:var(--purple-dim);border-color:rgba(167,139,250,.25);}.card.purple h4{color:#c4b5fd;}
+.card.gray{background:var(--bg4);border-color:var(--border2);}
+.card h4{font-family:'Syne',sans-serif;font-size:13.5px;font-weight:700;margin-bottom:7px;color:#fff;}
+.card p,.card li{font-size:13.5px;color:var(--text-muted);line-height:1.6;}
+.card ul,.card ol{padding-left:16px;}.card li{margin-bottom:3px;}
+
+/* ALERTS */
+.alert{display:flex;gap:10px;padding:10px 14px;border-radius:var(--rs);margin:10px 0;font-size:13px;line-height:1.6;}
+.alert .ai{font-size:14px;flex-shrink:0;margin-top:2px;}
+.alert.warn{background:var(--amber-dim);border-left:2px solid var(--amber);color:#f5c97a;}
+.alert.info{background:var(--blue-dim);border-left:2px solid #4f8ef7;color:#9dbffa;}
+.alert.success{background:var(--green-dim);border-left:2px solid var(--green);color:#7de8bd;}
+.alert.danger{background:var(--red-dim);border-left:2px solid var(--red);color:#f5a0a0;}
+.alert.coral{background:var(--coral-dim);border-left:2px solid var(--coral);color:#fcb0aa;}
+.alert strong{font-weight:500;color:inherit;}
+
+/* GRID */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;}
+@media(max-width:700px){.g2,.g3{grid-template-columns:1fr;}}
+
+/* KEY RULE */
+.kr{background:var(--bg3);border:1px solid;border-radius:var(--r);padding:1rem 1.3rem;display:flex;gap:12px;align-items:flex-start;margin:12px 0;}
+.kr .ki{font-size:18px;flex-shrink:0;}.kr .kt{font-size:14px;color:var(--text);line-height:1.65;}
+.kr.coral{border-color:var(--coral);}.kr.coral .kt strong{color:var(--coral);}
+.kr.amber{border-color:var(--amber);}.kr.amber .kt strong{color:var(--amber);}
+.kr.red{border-color:var(--red);}.kr.red .kt strong{color:var(--red);}
+.kr.green{border-color:var(--green);}.kr.green .kt strong{color:var(--green);}
+
+/* TABLE */
+.table-wrap{overflow-x:auto;border-radius:var(--r);border:1px solid var(--border);}
+table{width:100%;border-collapse:collapse;font-size:13.5px;}
+th{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--bg4);color:var(--text-dim);padding:10px 14px;text-align:left;border-bottom:1px solid var(--border);}
+td{padding:9px 14px;border-bottom:1px solid var(--border);vertical-align:top;color:var(--text-muted);}
+tr:last-child td{border-bottom:none;}tr:hover td{background:var(--bg4);}
+
+/* BADGES */
+.badge{display:inline-block;font-size:11px;font-weight:700;font-family:'Syne',sans-serif;padding:2px 9px;border-radius:20px;white-space:nowrap;}
+.bok{background:var(--green-dim);color:var(--green);border:1px solid rgba(62,207,142,.3);}
+.bnok{background:var(--red-dim);color:var(--red);border:1px solid rgba(241,107,107,.3);}
+.bwarn{background:var(--amber-dim);color:var(--amber);border:1px solid rgba(245,166,35,.3);}
+.bnew{font-size:10px;background:var(--amber-dim);color:var(--amber);border:1px solid rgba(245,166,35,.35);padding:1px 7px;border-radius:20px;font-weight:700;font-family:'Syne',sans-serif;margin-left:6px;vertical-align:middle;}
+
+/* PYRAMIDE */
+.pyramide{display:flex;flex-direction:column;align-items:center;gap:3px;margin:1.5rem 0;}
+.pyr-row{display:flex;align-items:center;justify-content:space-between;padding:10px 18px;border-radius:6px;font-family:'Syne',sans-serif;font-size:12px;font-weight:700;color:#fff;letter-spacing:.03em;transition:transform .15s;}
+.pyr-row:hover{transform:scaleX(1.01);}
+.pyr-row .pyr-note{font-size:10px;font-weight:400;opacity:.75;font-family:'DM Sans',sans-serif;text-align:right;}
+
+/* BLOCS GRID */
+.bloc-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px;}
+@media(max-width:700px){.bloc-grid{grid-template-columns:1fr;}}
+.bloc-card{border-radius:var(--r);overflow:hidden;border:1px solid var(--border);}
+.bloc-head{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:9px 14px;}
+.bloc-head.op{background:rgba(241,107,107,.2);color:#f5a0a0;border-bottom:1px solid rgba(241,107,107,.2);}
+.bloc-head.cn{background:rgba(79,142,247,.2);color:#9dbffa;border-bottom:1px solid rgba(79,142,247,.2);}
+.bloc-head.sp{background:rgba(62,207,142,.2);color:#7de8bd;border-bottom:1px solid rgba(62,207,142,.2);}
+.bloc-body{padding:12px 14px;background:var(--bg3);}
+.bloc-body li{font-size:12.5px;color:var(--text-muted);line-height:1.55;margin-bottom:4px;}
+.bloc-body ul{padding-left:14px;}
+.freq-tag{display:inline-block;margin-top:10px;font-size:11px;font-family:'Syne',sans-serif;font-weight:700;padding:3px 9px;border-radius:20px;}
+.freq-4{background:var(--amber-dim);color:var(--amber);border:1px solid rgba(245,166,35,.3);}
+.freq-1{background:var(--blue-dim);color:var(--blue);border:1px solid rgba(79,142,247,.3);}
+
+/* JURIS */
+.juris-card{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-bottom:10px;}
+.juris-hd{background:linear-gradient(135deg,#0d0f1a,#1a100d);padding:12px 16px;border-bottom:1px solid var(--border);}
+.juris-ref{font-family:'Syne',sans-serif;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);margin-bottom:3px;}
+.juris-title{font-family:'Syne',sans-serif;font-size:13.5px;font-weight:700;color:#fff;}
+.juris-body{padding:14px 16px;}
+.juris-body p,.juris-body li{font-size:13px;color:var(--text-muted);line-height:1.6;}
+.juris-ok{background:var(--green-dim);border-left:2px solid var(--green);border-radius:var(--rs);padding:10px 12px;margin-top:10px;font-size:13px;color:#7de8bd;}
+.juris-nok{background:var(--red-dim);border-left:2px solid var(--red);border-radius:var(--rs);padding:10px 12px;margin-top:8px;font-size:13px;color:#f5a0a0;}
+
+/* CAS PRATIQUE */
+.cas{background:var(--surface);border-radius:var(--rl);border:1px solid var(--border);overflow:hidden;margin-bottom:1.5rem;}
+.cas-hd{background:linear-gradient(135deg,#0d0f1a,#151a32);border-bottom:1px solid var(--border);padding:1.4rem 2rem;}
+.cas-label{font-family:'Syne',sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--purple);margin-bottom:5px;}
+.cas-hd h3{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;color:#fff;}
+.cas-body{padding:1.75rem 2rem;}
+.cas-ctx{font-size:13.5px;color:var(--text-muted);margin-bottom:1.4rem;line-height:1.65;background:var(--bg4);border-radius:var(--rs);padding:12px 14px;border-left:2px solid var(--purple);}
+.cas-item{display:flex;gap:12px;margin-bottom:1.4rem;}.cas-item:last-child{margin-bottom:0;}
+.cas-n{width:26px;height:26px;background:var(--purple-dim);border:1px solid rgba(167,139,250,.4);color:var(--purple);border-radius:50%;font-family:'Syne',sans-serif;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+.cas-c{flex:1;}.cas-c h4{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;margin-bottom:6px;color:#dde0f0;}
+.cas-c p{font-size:13.5px;color:var(--text-muted);line-height:1.6;}
+.ctoggle{width:100%;background:var(--bg4);border:1px solid var(--border2);border-radius:var(--rs);padding:9px 14px;text-align:left;cursor:pointer;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;color:var(--text-dim);letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;justify-content:space-between;transition:background .15s;margin-top:10px;}
+.ctoggle:hover{background:var(--bg3);}.ctoggle.open{border-radius:var(--rs) var(--rs) 0 0;border-bottom-color:transparent;color:var(--purple);}
+.ctoggle .arr{transition:transform .22s;}.ctoggle.open .arr{transform:rotate(180deg);}
+.cbody{display:none;border:1px solid var(--border2);border-top:none;border-radius:0 0 var(--rs) var(--rs);padding:1rem 1.2rem;background:var(--bg3);}
+.cbody.vis{display:block;}.cbody p,.cbody li{font-size:13.5px;color:var(--text-muted);line-height:1.65;}
+.cbody ul,.cbody ol{padding-left:18px;margin:6px 0;}.cbody li{margin-bottom:4px;}.cbody strong{color:var(--text);font-weight:500;}
+.verdict{display:inline-block;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;margin-bottom:10px;}
+.vok{background:var(--green-dim);color:var(--green);}.vnok{background:var(--red-dim);color:var(--red);}.vmix{background:var(--amber-dim);color:var(--amber);}
+.sep{height:1px;background:var(--border);margin:1.5rem 0;}
+.site-footer{border-top:1px solid var(--border);padding:1.2rem 2rem;text-align:center;font-size:12px;color:var(--text-dim);font-family:'Syne',sans-serif;}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="back-link" href="index.html">← Toutes les fiches</a>
+    <div class="header-label">Fiche 13 — Négociation collective</div>
+    <h1 class="header-title">La négociation collective et son objet</h1>
+    <p class="header-sub">Pyramide des normes · NAO · 3 blocs · Loyauté · Michelin 2002</p>
+  </div>
+</header>
+
+<nav class="nav-bar"><div class="nav-inner">
+  <a class="nav-link active" href="#pyramide">Pyramide</a>
+  <a class="nav-link" href="#nao">NAO</a>
+  <a class="nav-link" href="#blocs">3 blocs</a>
+  <a class="nav-link" href="#loyaute">Loyauté</a>
+  <a class="nav-link" href="#juris">Jurisprudence</a>
+  <a class="nav-link" href="#cas13">Cas pratique</a>
+</div></nav>
+
+<main class="main">
+
+<!-- ══ PYRAMIDE ══ -->
+<div class="fiche" id="pyramide">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 13</span><div>
+    <h2>La pyramide des normes post-2017</h2>
+    <p>Ordonnances Macron · Architecture à 3 niveaux</p>
+  </div></div>
+  <div class="fiche-body">
+
+    <div class="section">
+      <div class="pyramide">
+        <div class="pyr-row" style="width:220px;background:#8b1a10;">Constitution &amp; Droit européen <span class="pyr-note">Intangible</span></div>
+        <div class="pyr-row" style="width:290px;background:#a82215;">Loi — dispositions d'ordre public <span class="pyr-note">Non négociable</span></div>
+        <div class="pyr-row" style="width:360px;background:#1e3a8a;">Convention / accord de branche <span class="pyr-note">Prime sur blocs 2 &amp; 3</span></div>
+        <div class="pyr-row" style="width:430px;background:#2563a8;">Accord d'entreprise / groupe / établissement <span class="pyr-note">Peut primer sur la branche</span></div>
+        <div class="pyr-row" style="width:500px;background:#14532a;">Contrat de travail individuel <span class="pyr-note">Ne peut pas déroger en moins-disant</span></div>
+      </div>
+
+      <div class="kr coral">
+        <span class="ki">⚖️</span>
+        <div class="kt">Le Code du travail distingue : <strong>(1) dispositions d'ordre public</strong> (nul ne peut déroger) · <strong>(2) champ de la négociation collective</strong> (accord de branche et d'entreprise peuvent adapter) · <strong>(3) règles supplétives</strong> (s'appliquent à défaut d'accord). L'accord d'entreprise peut primer sur la branche dans les blocs 2 et 3, y compris en moins-disant dans certains domaines.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="st">Négociation libre vs obligatoire</div>
+      <div class="g2">
+        <div class="card gray">
+          <h4>Négociation libre</h4>
+          <p>Engagée spontanément par les parties sur n'importe quel thème. Aucune obligation légale de périodicité ni de résultat. Initiative des parties.</p>
+        </div>
+        <div class="card coral">
+          <h4>Négociation obligatoire (NAO)</h4>
+          <p>Imposée par la loi. Déclenche dès qu'un DS est nommé dans l'entreprise. Obligation de moyen (négocier), pas de résultat (parvenir à un accord).</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ NAO ══ -->
+<div class="fiche" id="nao">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 13</span><div>
+    <h2>La négociation obligatoire (NAO)</h2>
+    <p>Champ d'application · Accord de méthode · Sanctions</p>
+  </div></div>
+  <div class="fiche-body">
+
+    <div class="section">
+      <div class="st">Champ d'application</div>
+      <div class="card coral">
+        <h4>Qui est concerné ?</h4>
+        <p>Toute entreprise dans laquelle <strong>un délégué syndical a été nommé</strong> — quelle que soit sa taille. L'obligation naît au moment de la désignation du DS.</p>
+        <div class="alert warn" style="margin-top:8px;"><span class="ai">⚠️</span><span>Il n'y a pas d'obligation de <em>parvenir à un accord</em>, mais seulement d'<em>initier les négociations</em> (obligation de moyen, non de résultat).</span></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="st">L'accord de méthode</div>
+      <div class="card blue">
+        <h4>Contenu obligatoire</h4>
+        <ul>
+          <li>Les <strong>thèmes</strong> des négociations et leur <strong>périodicité</strong></li>
+          <li>Le <strong>contenu</strong> de chacun des thèmes</li>
+          <li>Le <strong>calendrier et les lieux</strong> des réunions</li>
+          <li>Les <strong>informations</strong> remises aux négociateurs et la date de remise</li>
+          <li>Les <strong>modalités de suivi</strong> des engagements souscrits</li>
+        </ul>
+      </div>
+      <div class="alert warn"><span class="ai">⏱️</span><span>La durée de l'accord de méthode <strong>ne peut excéder 4 ans</strong>. Même avec un accord de méthode, le plancher d'ordre public reste incontournable : négocier a minima tous les 4 ans sur la rémunération et l'égalité professionnelle H/F.</span></div>
+    </div>
+
+    <div class="section">
+      <div class="st">Sanctions en cas de manquement</div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Manquement</th><th>Sanction</th></tr></thead>
+        <tbody>
+          <tr><td>Non-ouverture des NAO (absence de convocation des syndicats)</td><td><strong>Délit d'entrave</strong> — sanctions pénales (amende, emprisonnement)</td></tr>
+          <tr><td>Absence d'accord ou de plan d'action sur l'égalité professionnelle H/F</td><td><strong>Pénalité de 1 % de la masse salariale</strong></td></tr>
+          <tr><td>Décision unilatérale pendant les négociations sans PV de désaccord</td><td>Illicéité de la mesure — responsabilité de l'employeur (D&amp;I)</td></tr>
+          <tr><td>Non-respect répété sur 6 ans</td><td>Suspension totale des exonérations de charges sociales</td></tr>
+        </tbody>
+      </table></div>
+      <div class="kr red" style="margin-top:12px;"><span class="ki">🚫</span><div class="kt">Tant que la négociation est en cours, l'employeur <strong>ne peut pas arrêter de décisions unilatérales</strong> sur les matières traitées, sauf urgence. Sans PV de désaccord préalable, toute mesure unilatérale est illicite — même si elle est raisonnable (Michelin, 2002).</div></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ 3 BLOCS ══ -->
+<div class="fiche" id="blocs">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 13</span><div>
+    <h2>Les trois blocs de négociation</h2>
+    <p>Ordre public · Champ de négociation · Règles supplétives</p>
+  </div></div>
+  <div class="fiche-body">
+
+    <div class="section">
+      <div class="bloc-grid">
+        <div class="bloc-card">
+          <div class="bloc-head op">Bloc 1 — Ordre public</div>
+          <div class="bloc-body">
+            <ul>
+              <li>Rémunération, temps de travail, partage de la valeur ajoutée</li>
+              <li>Égalité professionnelle H/F &amp; QVT</li>
+              <li>Gestion des parcours professionnels (GEPP) <em>(si +300 sal.)</em></li>
+            </ul>
+            <span class="freq-tag freq-4">Tous les 4 ans minimum</span>
+          </div>
+        </div>
+        <div class="bloc-card">
+          <div class="bloc-head cn">Bloc 2 — Champ de la négociation</div>
+          <div class="bloc-body">
+            <ul>
+              <li>Thèmes et périodicité définis par <strong>accord de méthode</strong></li>
+              <li>Doit respecter le minimum d'ordre public : 4 ans</li>
+              <li>Durée de l'accord de méthode ≤ 4 ans</li>
+            </ul>
+            <span class="freq-tag freq-4">Selon accord — max 4 ans</span>
+          </div>
+        </div>
+        <div class="bloc-card">
+          <div class="bloc-head sp">Bloc 3 — Règles supplétives</div>
+          <div class="bloc-body">
+            <ul>
+              <li>Rémunération, temps de travail, partage de la valeur : <strong>chaque année</strong></li>
+              <li>Égalité professionnelle : <strong>chaque année</strong></li>
+              <li>GEPP : <strong>tous les 3 ans</strong> (si +300 sal.)</li>
+            </ul>
+            <span class="freq-tag freq-1">S'applique à défaut d'accord</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="alert info"><span class="ai">ℹ️</span><div>
+        <strong>Règle des 12 mois :</strong> à compter de la fin de la dernière négociation (accord conclu ou PV de désaccord), l'employeur doit initier une nouvelle négociation dans un délai de <strong>12 mois</strong>. Si l'employeur ne prend pas l'initiative, un syndicat peut demander la mise en place des négociations.
+      </div></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ LOYAUTÉ ══ -->
+<div class="fiche" id="loyaute">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 13</span><div>
+    <h2>La loyauté de la négociation</h2>
+    <p>Obligations · PV de désaccord · Interdictions</p>
+  </div></div>
+  <div class="fiche-body">
+
+    <div class="section">
+      <div class="st">Obligations de l'employeur</div>
+      <div class="card coral">
+        <h4>Ce que l'employeur doit faire</h4>
+        <ul>
+          <li>Inviter <strong>tous les syndicats représentatifs</strong> sans exception — l'omission d'un syndicat représentatif vicie la procédure et peut entraîner la nullité de l'accord conclu</li>
+          <li>Fournir les <strong>informations nécessaires</strong> à la négociation (accès à la BDESE)</li>
+          <li><strong>Répondre aux propositions</strong> des syndicats et justifier ses positions</li>
+          <li>Respecter la <strong>confidentialité</strong> des informations remises</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="st">Le procès-verbal de désaccord — pièce indispensable</div>
+      <div class="kr green"><span class="ki">📄</span><div class="kt">En cas d'échec de la négociation, un <strong>PV de désaccord</strong> doit être établi. Il consigne les dernières propositions des parties et les mesures que l'employeur entend appliquer unilatéralement. <strong>Sans ce PV, aucune mesure unilatérale n'est possible.</strong></div></div>
+    </div>
+
+    <div class="section">
+      <div class="st">Interdictions</div>
+      <div class="g2">
+        <div class="card red">
+          <h4>Décision unilatérale pendant la NAO</h4>
+          <p>L'employeur ne peut pas arrêter de décisions unilatérales sur les matières en cours de négociation, sauf urgence. Toute décision sans PV de désaccord = illicite.</p>
+        </div>
+        <div class="card red">
+          <h4>Corrompre un syndicat</h4>
+          <p>Proposer un avantage (voyage, prime…) pour obtenir une signature = <strong>atteinte à l'indépendance syndicale + corruption active</strong>. L'accord est nul. Risque de poursuites pénales.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ JURISPRUDENCE ══ -->
+<div class="fiche" id="juris">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 13</span><div>
+    <h2>Jurisprudence</h2>
+    <p>Cass. soc. 13 février 2002 — Michelin</p>
+  </div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="juris-card">
+        <div class="juris-hd">
+          <div class="juris-ref">Cass. soc. · 13 février 2002 · n° 99-46.268</div>
+          <div class="juris-title">Manufacture française des pneumatiques Michelin c/ salariés</div>
+        </div>
+        <div class="juris-body">
+          <p><strong>Faits :</strong> Dans le cadre de l'aménagement du temps de travail, Michelin a, par note de service unilatérale, prévu que des samedis seraient chômés et récupérés à des dates fixées — sans établir de PV de désaccord à l'issue des négociations. Trois salariés ont refusé de se présenter aux jours de récupération imposés.</p>
+          <p style="margin-top:8px;"><strong>Question :</strong> L'employeur peut-il imposer unilatéralement une modification du calendrier de travail sans PV de désaccord ?</p>
+          <div class="juris-ok">
+            <strong>Principe posé :</strong> Tant que la négociation est en cours, l'employeur ne peut pas arrêter de décisions unilatérales sur les matières traitées, sauf urgence. Si aucun accord n'est conclu, un <strong>PV de désaccord</strong> doit être établi <em>avant</em> toute mesure unilatérale. Sans ce PV, la mesure est illicite — même si elle est raisonnable.
+          </div>
+          <div class="juris-nok">
+            <strong>Conséquence :</strong> Les salariés qui ont refusé de se présenter avaient raison. Ils ne peuvent pas être sanctionnés pour avoir refusé d'exécuter une mesure unilatérale illicite.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CAS PRATIQUE ══ -->
+<div class="cas" id="cas13">
+  <div class="cas-hd"><div class="cas-label">Cas pratique — Fiche 13</div><h3>ZENENCUISINE &amp; HORIZTECH — NAO et loyauté</h3></div>
+  <div class="cas-body">
+    <p class="cas-ctx">Deux situations indépendantes. Pour chacune, identifiez les violations et leurs conséquences juridiques.</p>
+
+    <!-- SITUATION 1 -->
+    <p style="font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--coral);margin-bottom:12px;">Situation 1 — ZENENCUISINE (465 salariés, restauration collective)</p>
+
+    <div class="cas-item"><span class="cas-n">A</span><div class="cas-c">
+      <h4>Le DRH n'a pas convoqué la CFE-CGC à la NAO, estimant que la négociation sur la prime de production ne concerne pas les cadres. Un accord a été signé et notifié aux autres syndicats le 10 novembre. La CFE-CGC en a eu connaissance le 15 février. Peut-elle contester ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vnok">Irrégularité — accord contestable</span>
+      <p>L'obligation de loyauté impose de convoquer <strong>tous les syndicats représentatifs</strong> sans distinction selon l'objet de la négociation. La CFE-CGC, représentative dans son collège, avait le droit de participer à la NAO même si la prime ne concerne pas les cadres. L'exclusion constitue une <strong>violation de la loyauté de la négociation</strong> susceptible d'entraîner la nullité de l'accord.</p>
+      <p style="margin-top:8px;"><strong>Sur le délai :</strong> le délai de contestation est de <strong>2 mois</strong> à compter de la notification (art. L2262-14 C. trav.). La CFE-CGC n'ayant jamais été notifiée, ce délai n'a jamais commencé à courir à son égard — elle reste recevable à agir. Juridiction : <strong>TJ</strong>.</p>
+      <p style="margin-top:8px;"><strong>Conséquence si nullité :</strong> l'accord est réputé n'avoir jamais existé. L'employeur devra reprendre la NAO en convoquant tous les syndicats représentatifs, y compris la CFE-CGC.</p>
+      </div>
+    </div></div>
+
+    <!-- SITUATION 2 -->
+    <div class="sep"></div>
+    <p style="font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--coral);margin-bottom:12px;">Situation 2 — HORIZTECH (620 salariés, informatique)</p>
+
+    <div class="cas-item"><span class="cas-n">B</span><div class="cas-c">
+      <h4>Un accord de méthode conclu en mars 2021 prévoit des NAO tous les 2 ans sur la rémunération et tous les 3 ans sur la GEPP. Il est prévu pour une durée de 5 ans. Est-il valide ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vmix">Partiellement invalide</span>
+      <p><strong>Problème n°1 — Durée :</strong> La durée d'un accord de méthode est plafonnée à <strong>4 ans</strong>. Un accord prévu pour 5 ans dépasse ce maximum légal. L'accord ne peut donc produire effet au-delà de mars 2025.</p>
+      <p style="margin-top:8px;"><strong>Problème n°2 — Périodicité rémunération :</strong> Tous les 2 ans est valide car cela reste dans la limite d'ordre public des 4 ans. Conforme.</p>
+      <p style="margin-top:8px;"><strong>Problème n°3 — GEPP :</strong> Tous les 3 ans est conforme au bloc supplétif pour les entreprises de plus de 300 salariés. Conforme.</p>
+      <p style="margin-top:8px;"><strong>Conclusion :</strong> L'accord est invalide uniquement sur sa durée (5 ans > 4 ans autorisés). Les périodicités prévues sont conformes.</p>
+      </div>
+    </div></div>
+
+    <div class="cas-item"><span class="cas-n">C</span><div class="cas-c">
+      <h4>En novembre 2024, la direction augmente unilatéralement les salaires de 2 % sans ouvrir de NAO, arguant que "les syndicats auraient dit non de toute façon". La CFDT conteste.</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vnok">Décision unilatérale illicite</span>
+      <p>L'argument selon lequel "les syndicats auraient dit non" est <strong>juridiquement inopérant</strong>. L'obligation de l'employeur est d'<em>ouvrir</em> la négociation (obligation de moyen), pas d'anticiper son résultat. Sans ouverture préalable de NAO et sans PV de désaccord, toute décision unilatérale sur la rémunération est illicite — même si elle est favorable aux salariés.</p>
+      <p style="margin-top:8px;"><strong>Conséquences :</strong> La mesure est illicite mais les augmentations accordées restent acquises aux salariés (avantages individuels acquis). La CFDT peut obtenir des D&amp;I pour atteinte à ses droits syndicaux devant le <strong>TJ</strong>, et faire constater l'irrégularité. L'employeur s'expose également à un <strong>délit d'entrave</strong> pour non-ouverture des NAO.</p>
+      </div>
+    </div></div>
+
+    <div class="cas-item"><span class="cas-n">D</span><div class="cas-c">
+      <h4>La CFDT veut exiger l'ouverture immédiate d'une NAO sur l'égalité H/F. En a-t-elle le droit ? Quelle procédure ? Quelles sanctions si refus ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vok">Oui — droit reconnu</span>
+      <p>Si le délai applicable (2 ans selon l'accord de méthode, ou 12 mois selon les règles supplétives si l'accord est caduc) est écoulé depuis la dernière NAO sur l'égalité H/F, la CFDT peut <strong>demander à l'employeur d'ouvrir les négociations</strong>.</p>
+      <p style="margin-top:8px;"><strong>Procédure :</strong> demande écrite à l'employeur. Si l'employeur refuse ou ne convoque pas les syndicats dans un délai raisonnable → <strong>délit d'entrave</strong> (sanctions pénales : amende). La CFDT peut saisir le TJ en référé pour obtenir la convocation sous astreinte.</p>
+      <p style="margin-top:8px;"><strong>Sanction complémentaire :</strong> en l'absence d'accord ou de plan d'action sur l'égalité professionnelle H/F, l'employeur s'expose à une <strong>pénalité de 1 % de la masse salariale</strong>.</p>
+      </div>
+    </div></div>
+
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">Dauphine — Relations Collectives de Travail 2025–2026 · Fiche 13 · <a href="index.html" style="color:var(--coral);text-decoration:none;">← Retour à l'accueil</a></footer>
+<script>
+function tog(btn){btn.classList.toggle('open');btn.nextElementSibling.classList.toggle('vis');}
+const links=document.querySelectorAll('.nav-link');
+const ids=['pyramide','nao','blocs','loyaute','juris','cas13'];
+window.addEventListener('scroll',()=>{let a=0;ids.forEach((id,i)=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<=90)a=i;});links.forEach((l,i)=>l.classList.toggle('active',i===a));});
+</script>
+</body>
+</html>

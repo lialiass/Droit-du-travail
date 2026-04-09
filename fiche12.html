@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiche 12 — L'action en justice des syndicats</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#13141a;--bg2:#1a1c25;--bg3:#20222e;--bg4:#272a38;--surface:#1e2030;--border:#2e3148;--border2:#3a3f60;--text:#e8eaf0;--text-muted:#8b90a8;--text-dim:#5c6080;--blue:#4f8ef7;--blue-dim:#1e2d52;--green:#3ecf8e;--green-dim:#14352a;--red:#f16b6b;--red-dim:#3a1a1a;--amber:#f5a623;--amber-dim:#332312;--purple:#a78bfa;--purple-dim:#231d40;--teal:#22d3ee;--teal-dim:#0b2d35;--r:10px;--rl:14px;--rs:6px;}
+*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.7;}
+.site-header{background:linear-gradient(135deg,#0d0f1a 0%,#0d1520 55%,#0f1a2a 100%);border-bottom:1px solid var(--border);padding:2.5rem 2rem 2rem;position:relative;overflow:hidden;}
+.site-header::before{content:'';position:absolute;top:-60px;right:-40px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(34,211,238,0.06) 0%,transparent 70%);}
+.header-inner{max-width:880px;margin:0 auto;position:relative;z-index:1;}
+.back-link{display:inline-flex;align-items:center;gap:6px;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);text-decoration:none;margin-bottom:14px;transition:color .2s;}.back-link:hover{color:var(--teal);}
+.header-label{font-family:'Syne',sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);opacity:.85;margin-bottom:8px;}
+.header-title{font-family:'Syne',sans-serif;font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:#fff;line-height:1.15;margin-bottom:6px;}
+.header-sub{font-size:13px;color:var(--text-muted);font-weight:300;}
+.nav-bar{background:rgba(19,20,26,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:0 2rem;position:sticky;top:0;z-index:100;}
+.nav-inner{max-width:880px;margin:0 auto;display:flex;overflow-x:auto;}
+.nav-link{font-family:'Syne',sans-serif;font-size:12px;font-weight:600;padding:13px 16px;color:var(--text-muted);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;transition:color .2s;}.nav-link:hover{color:var(--teal);}.nav-link.active{color:var(--teal);border-bottom-color:var(--teal);}
+.main{max-width:880px;margin:0 auto;padding:2.5rem 2rem 5rem;}
+.fiche{background:var(--surface);border-radius:var(--rl);border:1px solid var(--border);overflow:hidden;margin-bottom:2rem;}
+.fiche-hd{padding:1.4rem 2rem 1.2rem;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:1rem;background:var(--bg3);}
+.fiche-num{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:5px;white-space:nowrap;margin-top:3px;background:var(--teal);color:#051a1e;}
+.fiche-hd h2{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:3px;}
+.fiche-hd p{font-size:13px;color:var(--text-muted);font-weight:300;}
+.fiche-body{padding:2rem;}
+.section{margin-bottom:1.8rem;}.section:last-child{margin-bottom:0;}
+.st{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--border);}
+.card{border-radius:var(--r);padding:1rem 1.2rem;border:1px solid var(--border);margin-bottom:10px;background:var(--bg3);}
+.card.teal{background:var(--teal-dim);border-color:rgba(34,211,238,.25);}.card.teal h4{color:#6ee7f7;}
+.card.blue{background:var(--blue-dim);border-color:rgba(79,142,247,.25);}.card.blue h4{color:#9dbffa;}
+.card.green{background:var(--green-dim);border-color:rgba(62,207,142,.25);}.card.green h4{color:#7de8bd;}
+.card.red{background:var(--red-dim);border-color:rgba(241,107,107,.25);}.card.red h4{color:#f5a0a0;}
+.card.amber{background:var(--amber-dim);border-color:rgba(245,166,35,.25);}.card.amber h4{color:#f5c96a;}
+.card.purple{background:var(--purple-dim);border-color:rgba(167,139,250,.25);}.card.purple h4{color:#c4b5fd;}
+.card.gray{background:var(--bg4);border-color:var(--border2);}
+.card h4{font-family:'Syne',sans-serif;font-size:13.5px;font-weight:700;margin-bottom:7px;color:#fff;}
+.card p,.card li{font-size:13.5px;color:var(--text-muted);line-height:1.6;}
+.card ul,.card ol{padding-left:16px;}.card li{margin-bottom:3px;}
+.alert{display:flex;gap:10px;padding:10px 14px;border-radius:var(--rs);margin:10px 0;font-size:13px;line-height:1.6;}
+.alert .ai{font-size:14px;flex-shrink:0;margin-top:2px;}
+.alert.warn{background:var(--amber-dim);border-left:2px solid var(--amber);color:#f5c97a;}
+.alert.info{background:var(--blue-dim);border-left:2px solid #4f8ef7;color:#9dbffa;}
+.alert.success{background:var(--green-dim);border-left:2px solid var(--green);color:#7de8bd;}
+.alert.danger{background:var(--red-dim);border-left:2px solid var(--red);color:#f5a0a0;}
+.alert.teal{background:var(--teal-dim);border-left:2px solid var(--teal);color:#6ee7f7;}
+.alert strong{font-weight:500;color:inherit;}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}@media(max-width:580px){.g2{grid-template-columns:1fr;}}
+.kr{background:var(--bg3);border:1px solid;border-radius:var(--r);padding:1rem 1.3rem;display:flex;gap:12px;align-items:flex-start;margin:12px 0;}
+.kr .ki{font-size:18px;flex-shrink:0;}.kr .kt{font-size:14px;color:var(--text);line-height:1.65;}
+.kr.teal{border-color:var(--teal);}.kr.teal .kt strong{color:var(--teal);}
+.kr.amber{border-color:var(--amber);}.kr.amber .kt strong{color:var(--amber);}
+.kr.red{border-color:var(--red);}.kr.red .kt strong{color:var(--red);}
+.kr.green{border-color:var(--green);}.kr.green .kt strong{color:var(--green);}
+.table-wrap{overflow-x:auto;border-radius:var(--r);border:1px solid var(--border);}
+table{width:100%;border-collapse:collapse;font-size:13.5px;}
+th{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--bg4);color:var(--text-dim);padding:10px 14px;text-align:left;border-bottom:1px solid var(--border);}
+td{padding:9px 14px;border-bottom:1px solid var(--border);vertical-align:middle;color:var(--text-muted);}
+tr:last-child td{border-bottom:none;}tr:hover td{background:var(--bg4);}
+.badge{display:inline-block;font-size:11px;font-weight:700;font-family:'Syne',sans-serif;padding:2px 9px;border-radius:20px;white-space:nowrap;letter-spacing:.04em;}
+.bcph{background:var(--blue-dim);color:var(--blue);border:1px solid rgba(79,142,247,.3);}
+.btj{background:var(--teal-dim);color:var(--teal);border:1px solid rgba(34,211,238,.3);}
+.bta{background:var(--green-dim);color:var(--green);border:1px solid rgba(62,207,142,.3);}
+.bok{background:var(--green-dim);color:var(--green);border:1px solid rgba(62,207,142,.3);}
+.bnok{background:var(--red-dim);color:var(--red);border:1px solid rgba(241,107,107,.3);}
+.bwarn{background:var(--amber-dim);color:var(--amber);border:1px solid rgba(245,166,35,.3);}
+.bnew{font-size:10px;background:var(--amber-dim);color:var(--amber);border:1px solid rgba(245,166,35,.35);padding:1px 7px;border-radius:20px;font-weight:700;font-family:'Syne',sans-serif;margin-left:6px;vertical-align:middle;}
+/* FLOW */
+.flow{display:flex;flex-direction:column;gap:0;margin:14px 0;}
+.flow-step{display:flex;gap:14px;align-items:flex-start;padding:12px 0;position:relative;}
+.flow-step:not(:last-child)::after{content:'';position:absolute;left:13px;top:42px;bottom:-12px;width:2px;background:var(--border2);}
+.flow-num{width:28px;height:28px;border-radius:50%;background:var(--teal-dim);border:1px solid rgba(34,211,238,.4);color:var(--teal);font-family:'Syne',sans-serif;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;position:relative;z-index:1;}
+.flow-txt{font-size:13.5px;color:var(--text-muted);line-height:1.6;padding-top:3px;}.flow-txt strong{color:var(--text);font-weight:500;}
+/* JURIS */
+.juris-card{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-bottom:10px;}
+.juris-hd{background:linear-gradient(135deg,#0d0f1a,#0d1a2a);padding:12px 16px;border-bottom:1px solid var(--border);}
+.juris-ref{font-family:'Syne',sans-serif;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:3px;}
+.juris-title{font-family:'Syne',sans-serif;font-size:13.5px;font-weight:700;color:#fff;}
+.juris-body{padding:14px 16px;}
+.juris-body p,.juris-body li{font-size:13px;color:var(--text-muted);line-height:1.6;}
+.juris-body ul{padding-left:14px;}.juris-body li{margin-bottom:3px;}
+.juris-ok{background:var(--green-dim);border-left:2px solid var(--green);border-radius:var(--rs);padding:10px 12px;margin-top:10px;font-size:13px;color:#7de8bd;}
+.juris-nok{background:var(--red-dim);border-left:2px solid var(--red);border-radius:var(--rs);padding:10px 12px;margin-top:8px;font-size:13px;color:#f5a0a0;}
+/* CAS PRATIQUE */
+.cas{background:var(--surface);border-radius:var(--rl);border:1px solid var(--border);overflow:hidden;margin-bottom:1.5rem;}
+.cas-hd{background:linear-gradient(135deg,#0d0f1a,#151a32);border-bottom:1px solid var(--border);padding:1.4rem 2rem;}
+.cas-label{font-family:'Syne',sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--purple);margin-bottom:5px;}
+.cas-hd h3{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;color:#fff;}
+.cas-body{padding:1.75rem 2rem;}
+.cas-ctx{font-size:13.5px;color:var(--text-muted);margin-bottom:1.4rem;line-height:1.65;background:var(--bg4);border-radius:var(--rs);padding:12px 14px;border-left:2px solid var(--purple);}
+.cas-item{display:flex;gap:12px;margin-bottom:1.4rem;}.cas-item:last-child{margin-bottom:0;}
+.cas-n{width:26px;height:26px;background:var(--purple-dim);border:1px solid rgba(167,139,250,.4);color:var(--purple);border-radius:50%;font-family:'Syne',sans-serif;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+.cas-c{flex:1;}.cas-c h4{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;margin-bottom:6px;color:#dde0f0;}
+.cas-c p{font-size:13.5px;color:var(--text-muted);line-height:1.6;}
+.ctoggle{width:100%;background:var(--bg4);border:1px solid var(--border2);border-radius:var(--rs);padding:9px 14px;text-align:left;cursor:pointer;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;color:var(--text-dim);letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;justify-content:space-between;transition:background .15s;margin-top:10px;}
+.ctoggle:hover{background:var(--bg3);}.ctoggle.open{border-radius:var(--rs) var(--rs) 0 0;border-bottom-color:transparent;color:var(--purple);}
+.ctoggle .arr{transition:transform .22s;}.ctoggle.open .arr{transform:rotate(180deg);}
+.cbody{display:none;border:1px solid var(--border2);border-top:none;border-radius:0 0 var(--rs) var(--rs);padding:1rem 1.2rem;background:var(--bg3);}
+.cbody.vis{display:block;}.cbody p,.cbody li{font-size:13.5px;color:var(--text-muted);line-height:1.65;}
+.cbody ul,.cbody ol{padding-left:18px;margin:6px 0;}.cbody li{margin-bottom:4px;}.cbody strong{color:var(--text);font-weight:500;}
+.verdict{display:inline-block;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;margin-bottom:10px;}
+.vok{background:var(--green-dim);color:var(--green);}.vnok{background:var(--red-dim);color:var(--red);}.vmix{background:var(--amber-dim);color:var(--amber);}
+.sep{height:1px;background:var(--border);margin:1.5rem 0;}
+.site-footer{border-top:1px solid var(--border);padding:1.2rem 2rem;text-align:center;font-size:12px;color:var(--text-dim);font-family:'Syne',sans-serif;}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="back-link" href="index.html">← Toutes les fiches</a>
+    <div class="header-label">Fiche 12 — Action en justice</div>
+    <h1 class="header-title">L'action en justice des syndicats</h1>
+    <p class="header-sub">Substitution · Intérêt collectif · Nullité d'accord · Action de groupe · CPH vs TJ</p>
+  </div>
+</header>
+
+<nav class="nav-bar"><div class="nav-inner">
+  <a class="nav-link active" href="#principe">Principe</a>
+  <a class="nav-link" href="#substitution">Substitution</a>
+  <a class="nav-link" href="#propre">Nom propre</a>
+  <a class="nav-link" href="#juridictions">Juridictions</a>
+  <a class="nav-link" href="#juris">Jurisprudence</a>
+  <a class="nav-link" href="#cas12">Cas pratique</a>
+</div></nav>
+
+<main class="main">
+
+<!-- ══ PRINCIPE ══ -->
+<div class="fiche" id="principe">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 12</span><div><h2>Principe général</h2><p>« Nul ne plaide par procureur » · Deux types d'actions</p></div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="alert teal"><span class="ai">⚖️</span><span>En principe, un syndicat ne peut pas agir à la place d'un salarié. La loi prévoit des <strong>dérogations strictement limitées</strong> : l'action en substitution et l'action en son nom propre pour défendre l'intérêt collectif.</span></div>
+
+      <div class="st" style="margin-top:1.2rem;">Deux actions, deux logiques</div>
+      <div class="g2">
+        <div class="card blue">
+          <h4>Action en substitution</h4>
+          <p>Le syndicat agit <em>à la place</em> d'un salarié, devant la juridiction que ce dernier aurait saisie.</p>
+          <ul style="margin-top:8px;">
+            <li>Juridiction : <strong>CPH</strong> en règle générale</li>
+            <li>Accord du salarié non requis</li>
+            <li>Mais droit d'opposition écrit du salarié</li>
+            <li>Cas limitativement prévus par la loi</li>
+          </ul>
+        </div>
+        <div class="card teal">
+          <h4>Action en nom propre</h4>
+          <p>Le syndicat défend l'<em>intérêt collectif</em> de la profession.</p>
+          <ul style="margin-top:8px;">
+            <li>Juridiction : <strong>TJ</strong> principalement</li>
+            <li>Dommages-intérêts pour préjudice collectif</li>
+            <li>Injonction de cesser une pratique illicite</li>
+            <li>Pas de régularisation individuelle possible</li>
+          </ul>
+        </div>
+      </div>
+      <div class="kr teal"><span class="ki">🔑</span><div class="kt"><strong>Méthode partiel :</strong> se poser deux questions — <em>Qui agit ?</em> (salarié, syndicat en substitution, syndicat en nom propre) et <em>Pour quoi ?</em> (intérêt individuel ou collectif). Tout le reste en découle.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ SUBSTITUTION ══ -->
+<div class="fiche" id="substitution">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 12</span><div><h2>L'action en substitution</h2><p>3 cas limitatifs · CPH · Opposition possible</p></div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="alert warn"><span class="ai">⚠️</span><span>Les cas sont <strong>limitativement prévus par la loi</strong>. En dehors de ces 3 cas, le syndicat ne peut pas se substituer à un salarié.</span></div>
+
+      <div class="card amber" style="margin-top:12px;">
+        <h4>Cas 1 — Harcèlement moral ou sexuel</h4>
+        <p>Le syndicat peut agir au CPH à la place du salarié victime. Le salarié peut s'y opposer par écrit mais son accord préalable n'est pas requis.</p>
+      </div>
+      <div class="card amber">
+        <h4>Cas 2 — Requalification de CDD en CDI</h4>
+        <p>En cas d'abus dans le recours au CDD, le syndicat peut demander la requalification en CDI, sauf si le salarié s'y oppose.</p>
+        <div class="alert info" style="margin-top:8px;"><span class="ai">ℹ️</span><span><strong>CDD d'usage (CDDU) :</strong> certains secteurs (audiovisuel, spectacle, hôtellerie…) autorisent le CDDU sans justification de cas particulier. Un recours abusif même au CDDU peut donner lieu à requalification.</span></div>
+      </div>
+      <div class="card amber">
+        <h4>Cas 3 — Licenciement économique collectif</h4>
+        <p>Le syndicat peut se substituer aux salariés pour contester un licenciement économique collectif devant le CPH.</p>
+      </div>
+      <div class="kr red"><span class="ki">🚫</span><div class="kt">Dans tous les cas, le syndicat <strong>ne peut pas demander la régularisation individuelle</strong> de la situation de chaque salarié (arriérés de salaire, primes personnelles…). Cette action appartient à chaque salarié personnellement devant le CPH.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ NOM PROPRE ══ -->
+<div class="fiche" id="propre">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 12</span><div><h2>L'action en son nom propre</h2><p>Intérêt collectif · Nullité d'accord · Action de groupe</p></div></div>
+  <div class="fiche-body">
+
+    <div class="section">
+      <div class="st">1. Défense de l'intérêt collectif de la profession (art. L2132-3)</div>
+      <div class="card teal">
+        <h4>Ce que le syndicat peut obtenir</h4>
+        <ul>
+          <li>Faire <strong>reconnaître une irrégularité</strong> commise par l'employeur (violation légale, conventionnelle, ou du principe d'égalité)</li>
+          <li>Obtenir des <strong>dommages-intérêts</strong> pour préjudice causé à l'intérêt collectif</li>
+          <li>Faire <strong>enjoindre à l'employeur</strong> de cesser l'irrégularité, sous astreinte</li>
+        </ul>
+      </div>
+      <div class="alert danger"><span class="ai">🚫</span><span><strong>Limite absolue :</strong> le syndicat ne peut pas obtenir la <strong>régularisation individuelle</strong> des salariés (versement d'arriérés, reconstitution de carrière…). Ces actions restent personnelles à chaque salarié.</span></div>
+      <div class="alert success" style="margin-top:6px;"><span class="ai">✅</span><span><strong>Cass. soc. 22 nov. 2023 :</strong> l'intérêt à agir d'un syndicat n'est pas subordonné à la démonstration préalable du bien-fondé de l'action. Recevabilité et fond sont deux questions distinctes.</span></div>
+    </div>
+
+    <div class="section">
+      <div class="st">2. Nullité d'une convention ou d'un accord collectif</div>
+      <div class="card teal">
+        <h4>Règles</h4>
+        <ul>
+          <li>Juridiction : <strong>Tribunal judiciaire (TJ)</strong></li>
+          <li>Délai de prescription : <strong>2 mois</strong> à compter de la notification ou du dépôt de l'accord à la DREETS</li>
+          <li>Si annulé : l'accord est <strong>réputé n'avoir jamais existé</strong> (effet rétroactif)</li>
+        </ul>
+      </div>
+      <div class="alert warn"><span class="ai">⏱️</span><span><strong>Délai de 2 mois — classique de partiel.</strong> C'est l'un des délais les plus courts en droit du travail. Son non-respect rend l'action irrecevable. À ne pas confondre avec d'autres prescriptions.</span></div>
+    </div>
+
+    <div class="section">
+      <div class="st">3. L'action de groupe — Loi DDADUE du 30 avril 2025 <span class="bnew">NOUVEAUTÉ</span></div>
+      <div class="card purple">
+        <h4>Conditions</h4>
+        <ul>
+          <li>Exercée par un <strong>syndicat représentatif</strong> (≠ action en substitution, ouverte à tout syndicat avec section syndicale)</li>
+          <li>Pour le compte de <strong>plusieurs salariés</strong> victimes de dommages de même nature</li>
+          <li>Résultant d'un <strong>même manquement</strong> (ou de même nature) de l'employeur à ses obligations légales ou contractuelles</li>
+        </ul>
+      </div>
+      <div class="card purple">
+        <h4>Procédure en deux voies</h4>
+        <div class="flow">
+          <div class="flow-step">
+            <div class="flow-num">1</div>
+            <div class="flow-txt"><strong>Action en cessation :</strong> mise en demeure préalable obligatoire. L'employeur dispose d'<strong>1 mois</strong> pour informer le CSE et les syndicats représentatifs. Ce préalable est obligatoire avant toute saisine du TJ.</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-num">2</div>
+            <div class="flow-txt"><strong>Action en réparation :</strong> jugement en deux temps — (1) le TJ statue sur la responsabilité de l'employeur, (2) détermination du groupe d'indemnisation avec critères de rattachement et délai d'adhésion.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ JURIDICTIONS ══ -->
+<div class="fiche" id="juridictions">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 12</span><div><h2>Tableau des juridictions compétentes</h2><p>CPH vs TJ — méthode partiel</p></div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="table-wrap"><table>
+        <thead><tr><th>Type d'action</th><th>Qui agit ?</th><th>Juridiction</th></tr></thead>
+        <tbody>
+          <tr><td>Salarié conteste sa discrimination ou son licenciement</td><td>Salarié seul</td><td><span class="badge bcph">CPH</span></td></tr>
+          <tr><td>Paiement d'une prime individuelle (13e mois…)</td><td>Salarié seul</td><td><span class="badge bcph">CPH</span></td></tr>
+          <tr><td>Substitution — harcèlement, requalification CDD, lic. économique</td><td>Syndicat à la place du salarié</td><td><span class="badge bcph">CPH</span></td></tr>
+          <tr><td>Défense de l'intérêt collectif (inégalité salariale collective, D&amp;I syndicat…)</td><td>Syndicat en nom propre</td><td><span class="badge btj">TJ</span></td></tr>
+          <tr><td>Annulation d'un accord collectif <em>(délai : 2 mois !)</em></td><td>Syndicat en nom propre</td><td><span class="badge btj">TJ</span></td></tr>
+          <tr><td>Action de groupe (loi DDADUE 2025)</td><td>Syndicat représentatif</td><td><span class="badge btj">TJ</span></td></tr>
+          <tr><td>CSE — violation de ses prérogatives de consultation</td><td>CSE pour ses propres droits</td><td><span class="badge btj">TJ</span></td></tr>
+          <tr><td>Annulation d'une décision administrative (université, préfet…)</td><td>Étudiant, association…</td><td><span class="badge bta">Tribunal administratif</span></td></tr>
+        </tbody>
+      </table></div>
+      <div class="alert danger" style="margin-top:10px;"><span class="ai">❗</span><div><strong>Confusion classique à éviter :</strong> le <strong>CSE</strong> agit au TJ pour défendre <em>ses propres prérogatives</em> (consultation non respectée…). Le <strong>syndicat</strong> agit au CPH ou au TJ selon la nature de l'action. Les confondre = erreur de partiel.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ JURISPRUDENCE ══ -->
+<div class="fiche" id="juris">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 12</span><div><h2>Jurisprudence clé</h2><p>Cass. soc. 22 novembre 2023 — CFDT / TUI France</p></div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="juris-card">
+        <div class="juris-hd">
+          <div class="juris-ref">Cass. soc. · 22 novembre 2023 · n° 22-14.807</div>
+          <div class="juris-title">Fédération des services CFDT c/ Société TUI France</div>
+        </div>
+        <div class="juris-body">
+          <p><strong>Faits :</strong> Suite à plusieurs fusions (Marmara, Nouvelles Frontières, Transat), TUI France comptait des salariés issus de sociétés différentes, dont certains ne bénéficiaient pas du 13e mois versé aux autres. La CFDT a assigné TUI France au TJ pour : (1) constater l'inégalité, (2) obtenir des D&amp;I, (3) ordonner la régularisation individuelle des salariés lésés.</p>
+
+          <div class="juris-ok">
+            <strong>✓ Ce que le syndicat PEUT faire (art. L2132-3) :</strong>
+            <ul style="padding-left:14px;margin-top:6px;">
+              <li>Faire <strong>constater</strong> l'inégalité de traitement portant atteinte à l'intérêt collectif</li>
+              <li>Obtenir des <strong>dommages-intérêts</strong> en réparation du préjudice collectif</li>
+              <li>Obtenir une <strong>injonction sous astreinte</strong> de cesser l'irrégularité pour l'avenir</li>
+              <li>Agir <strong>sans démontrer préalablement le bien-fondé</strong> (l'intérêt à agir ≠ bien-fondé au fond)</li>
+            </ul>
+          </div>
+
+          <div class="juris-nok">
+            <strong>✗ Ce que le syndicat NE PEUT PAS faire :</strong>
+            <ul style="padding-left:14px;margin-top:6px;">
+              <li>Obtenir la <strong>régularisation individuelle</strong> de chaque salarié (versement d'arriérés, reconstitution de carrière…) → chaque salarié doit agir lui-même au CPH</li>
+            </ul>
+          </div>
+
+          <p style="margin-top:12px; font-size:13px;"><strong>Solution de la Cour :</strong> cassation partielle. La cour d'appel avait tort de déclarer irrecevable l'action en constatation et en D&amp;I pour préjudice collectif. Elle avait en revanche correctement jugé irrecevable la demande de régularisation individuelle.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CAS PRATIQUE ══ -->
+<div class="cas" id="cas12">
+  <div class="cas-hd"><div class="cas-label">Cas pratique — Fiche 12</div><h3>Société MediaPlus — Inégalités et litiges syndicaux</h3></div>
+  <div class="cas-body">
+    <p class="cas-ctx">La société MediaPlus (350 salariés, secteur audiovisuel) fait face à plusieurs situations litigieuses. La CFDT est représentative (22 %). Le syndicat MOU (fondé il y a 14 mois, non affilié) a désigné un RSS. Analysez les voies d'action disponibles pour chaque situation.</p>
+
+    <div class="cas-item"><span class="cas-n">A</span><div class="cas-c">
+      <h4>12 techniciens en CDD d'usage enchaînent les contrats depuis 3 ans sur les mêmes postes permanents. Ils n'osent pas agir seuls par peur de ne pas être renouvelés. La CFDT veut agir à leur place. Le MOU aussi.</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vmix">CFDT : oui (substitution) — MOU : non</span>
+      <p><strong>CFDT :</strong> la requalification de CDD en CDI est l'un des 3 cas limitatifs d'action en substitution. La CFDT, représentative, peut saisir le <strong>CPH</strong> à la place des techniciens, sauf opposition écrite de ces derniers. L'argument de la peur des représailles ne fait pas obstacle juridiquement — tout refus de renouvellement motivé par cette action constituerait une discrimination.</p>
+      <p style="margin-top:8px;"><strong>MOU :</strong> le MOU n'a que 14 mois d'existence et n'est affilié à aucune confédération représentative au niveau national interprofessionnel. Il ne remplit pas la condition des 2 ans pour constituer une section syndicale autonome. Il ne peut donc pas agir en substitution. Le RSS ne dispose que de prérogatives de représentation locale, sans pouvoir ester en justice au nom des salariés.</p>
+      <p style="margin-top:8px;"><strong>Limite commune :</strong> même la CFDT ne peut pas demander le versement des différences de salaire à chaque technicien individuellement — cette régularisation appartient à chacun d'eux devant le CPH.</p></div>
+    </div></div>
+
+    <div class="cas-item"><span class="cas-n">B</span><div class="cas-c">
+      <h4>La direction a signé le 1er février un accord instituant une prime de productivité, avec la seule signature de la CFDT (22 %). FO (non représentative dans l'entreprise) veut contester cet accord. Le MOU aussi.</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vnok">Ni FO ni MOU — accord potentiellement nul mais action bloquée pour eux</span>
+      <p><strong>Sur la validité de l'accord :</strong> depuis les ordonnances Macron, un accord collectif d'entreprise doit être signé par des syndicats représentatifs ayant recueilli <strong>plus de 50 % des suffrages</strong> au 1er tour des dernières élections CSE. La CFDT seule avec 22 % ne satisfait pas ce seuil → l'accord est probablement nul.</p>
+      <p style="margin-top:8px;"><strong>FO :</strong> FO n'est pas représentative dans l'entreprise. Elle n'a donc pas qualité pour agir en nullité d'un accord d'entreprise. (Si elle était représentative dans un établissement, elle pourrait contester pour les matières affectant cet établissement.)</p>
+      <p style="margin-top:8px;"><strong>MOU :</strong> non représentatif, ne peut pas agir en nullité d'accord collectif.</p>
+      <p style="margin-top:8px;"><strong>Qui peut agir ?</strong> Tout syndicat <strong>représentatif</strong> dans l'entreprise peut contester. En l'espèce, si un autre syndicat représentatif existe, il peut saisir le <strong>TJ dans un délai de 2 mois</strong> à compter du dépôt de l'accord à la DREETS. Passé ce délai, l'action est irrecevable.</p></div>
+    </div></div>
+
+    <div class="cas-item"><span class="cas-n">C</span><div class="cas-c">
+      <h4>Une étude interne révèle que 18 monteuses sont rémunérées 18 % de moins que leurs collègues masculins à poste équivalent. La CFDT veut agir pour "faire cesser cette situation et obtenir réparation pour chacune". Que peut-elle réellement obtenir ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vmix">Action recevable — mais portée limitée</span>
+      <p><strong>Ce que la CFDT PEUT faire :</strong> agir en son nom propre au <strong>TJ</strong> (art. L2132-3) pour :</p>
+      <ul>
+        <li>Faire <strong>constater</strong> l'inégalité salariale fondée sur le sexe portant atteinte à l'intérêt collectif de la profession</li>
+        <li>Obtenir des <strong>dommages-intérêts</strong> pour le préjudice collectif subi par le syndicat</li>
+        <li>Obtenir une <strong>injonction sous astreinte</strong> d'aligner les rémunérations pour l'avenir</li>
+      </ul>
+      <p style="margin-top:8px;"><strong>Ce que la CFDT NE PEUT PAS faire :</strong> obtenir le versement des arriérés de salaire à chacune des 18 monteuses individuellement. Cette régularisation individuelle (différences de salaire pour le passé) appartient à chaque salariée, qui doit saisir le CPH personnellement.</p>
+      <p style="margin-top:8px;"><strong>Option complémentaire — action de groupe (loi DDADUE 2025) :</strong> la CFDT, représentative, peut exercer une action de groupe. Elle doit d'abord adresser une <strong>mise en demeure préalable</strong> à l'employeur (qui dispose de 1 mois pour réagir), puis saisir le TJ. Cette voie permet d'obtenir réparation pour l'ensemble des salariées via un mécanisme d'adhésion au groupe.</p></div>
+    </div></div>
+
+    <div class="cas-item"><span class="cas-n">D</span><div class="cas-c">
+      <h4>Le CSE n'a pas été consulté avant la mise en place d'un nouveau logiciel de surveillance des activités. Il veut agir. Quelle juridiction ? Sur quel fondement ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vok">Action recevable — TJ</span>
+      <p>Le CSE agit pour défendre <strong>ses propres prérogatives</strong> — en l'espèce, son droit à être consulté préalablement sur toute modification de l'organisation du travail (art. L2312-8 C. trav.). Il ne s'agit pas d'un litige individuel entre un salarié et l'employeur.</p>
+      <p style="margin-top:8px;"><strong>Juridiction : Tribunal judiciaire (TJ)</strong>, compétent pour les litiges collectifs portant sur les prérogatives des institutions représentatives du personnel.</p>
+      <p style="margin-top:8px;"><strong>Ce que le CSE peut demander :</strong> suspension de la mise en place du logiciel, reprise de la procédure de consultation, dommages-intérêts pour le préjudice subi par le CSE, et éventuellement désignation d'un expert aux frais de l'employeur si la mesure affecte les conditions de travail.</p>
+      <p style="margin-top:8px;"><strong>Erreur à ne pas commettre :</strong> un syndicat représentatif pourrait aussi agir en son nom au TJ pour défendre l'intérêt collectif — mais c'est une action distincte. Ne pas confondre l'action du CSE (pour ses propres droits) et l'action syndicale (pour l'intérêt collectif de la profession).</p></div>
+    </div></div>
+
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">Dauphine — Relations Collectives de Travail 2025–2026 · Fiche 12 · <a href="index.html" style="color:var(--teal);text-decoration:none;">← Retour à l'accueil</a></footer>
+<script>
+function tog(btn){btn.classList.toggle('open');btn.nextElementSibling.classList.toggle('vis');}
+const links=document.querySelectorAll('.nav-link');
+const ids=['principe','substitution','propre','juridictions','juris','cas12'];
+window.addEventListener('scroll',()=>{let a=0;ids.forEach((id,i)=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<=90)a=i;});links.forEach((l,i)=>l.classList.toggle('active',i===a));});
+</script>
+</body>
+</html>

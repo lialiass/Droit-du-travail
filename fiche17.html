@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiche 17 — Vie et mort des accords collectifs</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#13141a;--bg2:#1a1c25;--bg3:#20222e;--bg4:#272a38;--surface:#1e2030;--border:#2e3148;--border2:#3a3f60;--text:#e8eaf0;--text-muted:#8b90a8;--text-dim:#5c6080;--blue:#4f8ef7;--blue-dim:#1e2d52;--green:#3ecf8e;--green-dim:#14352a;--red:#f16b6b;--red-dim:#3a1a1a;--amber:#f5a623;--amber-dim:#332312;--purple:#a78bfa;--purple-dim:#231d40;--sky:#38bdf8;--sky-dim:#082030;--r:10px;--rl:14px;--rs:6px;}
+*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.7;}
+.site-header{background:linear-gradient(135deg,#0d0f1a 0%,#081820 55%,#0a1e28 100%);border-bottom:1px solid var(--border);padding:2.5rem 2rem 2rem;position:relative;overflow:hidden;}
+.site-header::before{content:'';position:absolute;top:-60px;right:-40px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.06) 0%,transparent 70%);}
+.header-inner{max-width:880px;margin:0 auto;position:relative;z-index:1;}
+.back-link{display:inline-flex;align-items:center;gap:6px;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);text-decoration:none;margin-bottom:14px;transition:color .2s;}.back-link:hover{color:var(--sky);}
+.header-label{font-family:'Syne',sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);opacity:.85;margin-bottom:8px;}
+.header-title{font-family:'Syne',sans-serif;font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:#fff;line-height:1.15;margin-bottom:6px;}
+.header-sub{font-size:13px;color:var(--text-muted);font-weight:300;}
+.nav-bar{background:rgba(19,20,26,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:0 2rem;position:sticky;top:0;z-index:100;}
+.nav-inner{max-width:880px;margin:0 auto;display:flex;overflow-x:auto;}
+.nav-link{font-family:'Syne',sans-serif;font-size:12px;font-weight:600;padding:13px 16px;color:var(--text-muted);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;transition:color .2s;}.nav-link:hover{color:var(--sky);}.nav-link.active{color:var(--sky);border-bottom-color:var(--sky);}
+.main{max-width:880px;margin:0 auto;padding:2.5rem 2rem 5rem;}
+.fiche{background:var(--surface);border-radius:var(--rl);border:1px solid var(--border);overflow:hidden;margin-bottom:2rem;}
+.fiche-hd{padding:1.4rem 2rem 1.2rem;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:1rem;background:var(--bg3);}
+.fiche-num{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:5px;white-space:nowrap;margin-top:3px;background:var(--sky);color:#021018;}
+.fiche-hd h2{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:3px;}
+.fiche-hd p{font-size:13px;color:var(--text-muted);font-weight:300;}
+.fiche-body{padding:2rem;}
+.section{margin-bottom:1.8rem;}.section:last-child{margin-bottom:0;}
+.st{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--border);}
+.card{border-radius:var(--r);padding:1rem 1.2rem;border:1px solid var(--border);margin-bottom:10px;background:var(--bg3);}
+.card.sky{background:var(--sky-dim);border-color:rgba(56,189,248,.25);}.card.sky h4{color:#7dd3fc;}
+.card.blue{background:var(--blue-dim);border-color:rgba(79,142,247,.25);}.card.blue h4{color:#9dbffa;}
+.card.green{background:var(--green-dim);border-color:rgba(62,207,142,.25);}.card.green h4{color:#7de8bd;}
+.card.red{background:var(--red-dim);border-color:rgba(241,107,107,.25);}.card.red h4{color:#f5a0a0;}
+.card.amber{background:var(--amber-dim);border-color:rgba(245,166,35,.25);}.card.amber h4{color:#f5c96a;}
+.card.gray{background:var(--bg4);border-color:var(--border2);}
+.card h4{font-family:'Syne',sans-serif;font-size:13.5px;font-weight:700;margin-bottom:7px;color:#fff;}
+.card p,.card li{font-size:13.5px;color:var(--text-muted);line-height:1.6;}
+.card ul,.card ol{padding-left:16px;}.card li{margin-bottom:3px;}
+.alert{display:flex;gap:10px;padding:10px 14px;border-radius:var(--rs);margin:10px 0;font-size:13px;line-height:1.6;}
+.alert .ai{font-size:14px;flex-shrink:0;margin-top:2px;}
+.alert.warn{background:var(--amber-dim);border-left:2px solid var(--amber);color:#f5c97a;}
+.alert.info{background:var(--blue-dim);border-left:2px solid #4f8ef7;color:#9dbffa;}
+.alert.success{background:var(--green-dim);border-left:2px solid var(--green);color:#7de8bd;}
+.alert.danger{background:var(--red-dim);border-left:2px solid var(--red);color:#f5a0a0;}
+.alert.sky{background:var(--sky-dim);border-left:2px solid var(--sky);color:#7dd3fc;}
+.alert strong{font-weight:500;color:inherit;}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+@media(max-width:580px){.g2{grid-template-columns:1fr;}}
+.kr{background:var(--bg3);border:1px solid;border-radius:var(--r);padding:1rem 1.3rem;display:flex;gap:12px;align-items:flex-start;margin:12px 0;}
+.kr .ki{font-size:18px;flex-shrink:0;}.kr .kt{font-size:14px;color:var(--text);line-height:1.65;}
+.kr.sky{border-color:var(--sky);}.kr.sky .kt strong{color:var(--sky);}
+.kr.amber{border-color:var(--amber);}.kr.amber .kt strong{color:var(--amber);}
+.kr.green{border-color:var(--green);}.kr.green .kt strong{color:var(--green);}
+.table-wrap{overflow-x:auto;border-radius:var(--r);border:1px solid var(--border);}
+table{width:100%;border-collapse:collapse;font-size:13px;}
+th{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--bg4);color:var(--text-dim);padding:9px 12px;text-align:left;border-bottom:1px solid var(--border);}
+td{padding:9px 12px;border-bottom:1px solid var(--border);vertical-align:top;color:var(--text-muted);}
+tr:last-child td{border-bottom:none;}tr:hover td{background:var(--bg4);}
+.tag-key{display:inline-block;font-size:11px;font-weight:700;font-family:'Syne',sans-serif;background:var(--sky-dim);color:var(--sky);border:1px solid rgba(56,189,248,.3);padding:2px 9px;border-radius:20px;}
+.tag-ok{display:inline-block;font-size:11px;font-weight:700;font-family:'Syne',sans-serif;background:var(--green-dim);color:var(--green);border:1px solid rgba(62,207,142,.3);padding:2px 9px;border-radius:20px;}
+/* DENONCE GRID */
+.denonce-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0;}
+@media(max-width:580px){.denonce-grid{grid-template-columns:1fr;}}
+.denonce-card{border-radius:var(--r);overflow:hidden;border:1px solid var(--border);}
+.denonce-head{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;padding:9px 14px;text-align:center;}
+.denonce-head.ok{background:rgba(62,207,142,.15);color:var(--green);border-bottom:1px solid rgba(62,207,142,.2);}
+.denonce-head.nok{background:rgba(241,107,107,.15);color:var(--red);border-bottom:1px solid rgba(241,107,107,.2);}
+.denonce-body{padding:12px 14px;background:var(--bg3);font-size:13px;color:var(--text-muted);line-height:1.6;}
+/* TIMELINE */
+.timeline{margin:14px 0;}
+.tl-seg{display:flex;gap:14px;padding:10px 0;position:relative;}
+.tl-seg:not(:last-child)::after{content:'';position:absolute;left:14px;top:44px;bottom:-10px;width:2px;background:var(--border2);}
+.tl-dot{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:'Syne',sans-serif;font-size:10px;font-weight:700;position:relative;z-index:1;}
+.s0 .tl-dot{background:var(--red-dim);border:1px solid rgba(241,107,107,.4);color:var(--red);}
+.s1 .tl-dot{background:var(--amber-dim);border:1px solid rgba(245,166,35,.4);color:var(--amber);}
+.s2 .tl-dot{background:var(--blue-dim);border:1px solid rgba(79,142,247,.4);color:var(--blue);}
+.s3 .tl-dot{background:var(--green-dim);border:1px solid rgba(62,207,142,.4);color:var(--green);}
+.tl-content{flex:1;padding-top:3px;}
+.tl-head{font-family:'Syne',sans-serif;font-size:12px;font-weight:700;margin-bottom:4px;}
+.s0 .tl-head{color:var(--red);}.s1 .tl-head{color:var(--amber);}.s2 .tl-head{color:var(--blue);}.s3 .tl-head{color:var(--green);}
+.tl-body{font-size:13px;color:var(--text-muted);line-height:1.6;}
+/* CAS PRATIQUE */
+.cas{background:var(--surface);border-radius:var(--rl);border:1px solid var(--border);overflow:hidden;margin-bottom:1.5rem;}
+.cas-hd{background:linear-gradient(135deg,#0d0f1a,#151a32);border-bottom:1px solid var(--border);padding:1.4rem 2rem;}
+.cas-label{font-family:'Syne',sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--purple);margin-bottom:5px;}
+.cas-hd h3{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;color:#fff;}
+.cas-body{padding:1.75rem 2rem;}
+.cas-ctx{font-size:13.5px;color:var(--text-muted);margin-bottom:1.4rem;line-height:1.65;background:var(--bg4);border-radius:var(--rs);padding:12px 14px;border-left:2px solid var(--purple);}
+.cas-item{display:flex;gap:12px;margin-bottom:1.4rem;}.cas-item:last-child{margin-bottom:0;}
+.cas-n{width:26px;height:26px;background:var(--purple-dim);border:1px solid rgba(167,139,250,.4);color:var(--purple);border-radius:50%;font-family:'Syne',sans-serif;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+.cas-c{flex:1;}.cas-c h4{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;margin-bottom:6px;color:#dde0f0;}
+.cas-c p{font-size:13.5px;color:var(--text-muted);line-height:1.6;}
+.ctoggle{width:100%;background:var(--bg4);border:1px solid var(--border2);border-radius:var(--rs);padding:9px 14px;text-align:left;cursor:pointer;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;color:var(--text-dim);letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;justify-content:space-between;transition:background .15s;margin-top:10px;}
+.ctoggle:hover{background:var(--bg3);}.ctoggle.open{border-radius:var(--rs) var(--rs) 0 0;border-bottom-color:transparent;color:var(--purple);}
+.ctoggle .arr{transition:transform .22s;}.ctoggle.open .arr{transform:rotate(180deg);}
+.cbody{display:none;border:1px solid var(--border2);border-top:none;border-radius:0 0 var(--rs) var(--rs);padding:1rem 1.2rem;background:var(--bg3);}
+.cbody.vis{display:block;}.cbody p,.cbody li{font-size:13.5px;color:var(--text-muted);line-height:1.65;}
+.cbody ul,.cbody ol{padding-left:18px;margin:6px 0;}.cbody li{margin-bottom:4px;}.cbody strong{color:var(--text);font-weight:500;}
+.verdict{display:inline-block;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;margin-bottom:10px;}
+.vok{background:var(--green-dim);color:var(--green);}.vnok{background:var(--red-dim);color:var(--red);}.vmix{background:var(--amber-dim);color:var(--amber);}
+.sep{height:1px;background:var(--border);margin:1.5rem 0;}
+.site-footer{border-top:1px solid var(--border);padding:1.2rem 2rem;text-align:center;font-size:12px;color:var(--text-dim);font-family:'Syne',sans-serif;}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="back-link" href="index.html">← Toutes les fiches</a>
+    <div class="header-label">Fiche 17 — Vie et mort des accords</div>
+    <h1 class="header-title">Vie et mort des accords collectifs</h1>
+    <p class="header-sub">Durée · Révision · Dénonciation · Mise en cause · Garantie de rémunération</p>
+  </div>
+</header>
+<nav class="nav-bar"><div class="nav-inner">
+  <a class="nav-link active" href="#duree">Durée</a>
+  <a class="nav-link" href="#revision">Révision</a>
+  <a class="nav-link" href="#denonciation">Dénonciation</a>
+  <a class="nav-link" href="#mise-en-cause">Mise en cause</a>
+  <a class="nav-link" href="#recap">Délais clés</a>
+  <a class="nav-link" href="#cas17">Cas pratique</a>
+</div></nav>
+<main class="main">
+
+<!-- ══ DURÉE ══ -->
+<div class="fiche" id="duree">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 17</span><div>
+    <h2>Durée et fin naturelle de l'accord</h2>
+    <p>Déterminée · Indéterminée · Durée présumée</p>
+  </div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="g2">
+        <div class="card sky">
+          <h4>Durée déterminée</h4>
+          <p>L'accord prend fin automatiquement à l'arrivée du terme. <strong>Impossible de dénoncer unilatéralement</strong> — il faut l'accord des deux parties pour y mettre fin avant terme.</p>
+        </div>
+        <div class="card sky">
+          <h4>Durée indéterminée</h4>
+          <p>L'accord peut être <strong>dénoncé unilatéralement</strong> selon les règles légales. C'est la seule forme susceptible de dénonciation.</p>
+        </div>
+      </div>
+      <div class="alert warn"><span class="ai">⚠️</span><div><strong>Aucune durée précisée → durée présumée de 5 ans.</strong> À l'issue, si l'accord n'est pas renouvelé, il cesse de produire ses effets.<br><strong>Classique de partiel :</strong> un accord à durée déterminée ne peut pas être dénoncé unilatéralement — erreur très fréquente.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ RÉVISION ══ -->
+<div class="fiche" id="revision">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 17</span><div>
+    <h2>La révision</h2>
+    <p>Modification sans suppression · Qui peut initier</p>
+  </div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="g2">
+        <div class="card blue">
+          <h4>Pendant le cycle électoral de signature</h4>
+          <p>Seuls les <strong>syndicats signataires</strong> et l'employeur peuvent initier la révision. Un syndicat non signataire ne peut pas demander la révision.</p>
+        </div>
+        <div class="card blue">
+          <h4>Après de nouvelles élections</h4>
+          <p>Tout <strong>syndicat représentatif</strong> peut demander la révision, même s'il n'était pas signataire de l'accord initial. Un syndicat ayant perdu sa représentativité ne peut plus initier la révision.</p>
+        </div>
+      </div>
+      <div class="alert success"><span class="ai">✅</span><div><strong>Effet de la révision :</strong> l'accord modifié remplace intégralement l'ancien. Les salariés ne peuvent plus se prévaloir des anciennes dispositions, même plus favorables. Pas de période de survie — la révision prend effet immédiatement dès son entrée en vigueur. <strong>C'est la voie la plus rapide pour modifier un accord</strong> (vs dénonciation : 15 mois).</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ DÉNONCIATION ══ -->
+<div class="fiche" id="denonciation">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 17</span><div>
+    <h2>La dénonciation</h2>
+    <p>Qui peut dénoncer · Timeline · Garantie de rémunération</p>
+  </div></div>
+  <div class="fiche-body">
+
+    <div class="section">
+      <div class="st">Qui peut dénoncer ?</div>
+      <div class="denonce-grid">
+        <div class="denonce-card">
+          <div class="denonce-head ok">✓ Peut dénoncer</div>
+          <div class="denonce-body">
+            <strong>L'employeur</strong> signataire, seul.<br><br>
+            <strong>La totalité des syndicats signataires</strong> agissant ensemble.<br><br>
+            Après nouvelles élections : syndicats représentatifs ayant recueilli la <strong>majorité des suffrages exprimés</strong> en faveur des organisations représentatives — même non signataires à l'origine.
+          </div>
+        </div>
+        <div class="denonce-card">
+          <div class="denonce-head nok">✗ Ne peut pas dénoncer</div>
+          <div class="denonce-body">
+            Un syndicat signataire <strong>seul</strong> ne représentant pas la majorité des suffrages.<br><br>
+            Un syndicat ayant <strong>perdu sa représentativité</strong> après les élections.<br><br>
+            Un syndicat non signataire <strong>minoritaire</strong> seul.
+          </div>
+        </div>
+      </div>
+      <div class="alert warn"><span class="ai">⚠️</span><div><strong>Règle miroir :</strong> pour dénoncer (côté syndicats après nouvelles élections), il faut la <strong>majorité des suffrages exprimés en faveur des représentatifs</strong> — même seuil que pour conclure un accord. C'est la règle des 50 % appliquée à la dénonciation.</div></div>
+    </div>
+
+    <div class="section">
+      <div class="st">Timeline de la dénonciation</div>
+      <div class="timeline">
+        <div class="tl-seg s0">
+          <div class="tl-dot">J0</div>
+          <div class="tl-content">
+            <div class="tl-head">Dénonciation — notification et dépôt à la DREETS</div>
+            <div class="tl-body">L'accord continue de s'appliquer intégralement. Aucun avantage ne peut être retiré.</div>
+          </div>
+        </div>
+        <div class="tl-seg s1">
+          <div class="tl-dot">3M</div>
+          <div class="tl-content">
+            <div class="tl-head">Préavis de 3 mois (sauf clause contraire dans l'accord)</div>
+            <div class="tl-body">L'accord s'applique normalement. L'employeur doit ouvrir les négociations d'un accord de substitution.</div>
+          </div>
+        </div>
+        <div class="tl-seg s2">
+          <div class="tl-dot">12M</div>
+          <div class="tl-content">
+            <div class="tl-head">Survie de 12 mois après le préavis</div>
+            <div class="tl-body">L'accord dénoncé <strong>continue de s'appliquer</strong> pour inciter à négocier un accord de substitution. Si un accord de substitution est signé, la période de survie prend fin immédiatement.</div>
+          </div>
+        </div>
+        <div class="tl-seg s3">
+          <div class="tl-dot">15M</div>
+          <div class="tl-content">
+            <div class="tl-head">Après J+15 mois — sans accord de substitution</div>
+            <div class="tl-body">L'accord cesse. Mais <strong>garantie de rémunération</strong> maintenue pour les salariés présents au moment de la dénonciation.</div>
+          </div>
+        </div>
+      </div>
+      <div class="alert sky"><span class="ai">💡</span><span><strong>Total : 3 mois de préavis + 12 mois de survie = 15 mois minimum</strong> avant toute possibilité de supprimer un avantage issu de l'accord dénoncé — et encore, seulement pour les nouveaux embauchés.</span></div>
+    </div>
+
+    <div class="section">
+      <div class="st">La garantie de rémunération</div>
+      <div class="card green">
+        <h4>Contenu de la garantie</h4>
+        <p>Si aucun accord de substitution n'est conclu à l'issue des 15 mois, les salariés présents lors de la dénonciation conservent une rémunération au moins équivalente à celle perçue sous l'accord dénoncé. L'employeur verse une <strong>indemnité différentielle</strong> si un nouvel accord moins favorable est conclu.</p>
+      </div>
+      <div class="alert danger"><span class="ai">🚫</span><span>La garantie ne profite <strong>qu'aux salariés présents au moment de la dénonciation</strong>. Les salariés embauchés après la dénonciation ne bénéficient pas de la garantie de rémunération.</span></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ MISE EN CAUSE ══ -->
+<div class="fiche" id="mise-en-cause">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 17</span><div>
+    <h2>La mise en cause</h2>
+    <p>Événement extérieur · Même procédure que la dénonciation</p>
+  </div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="card sky">
+        <h4>Événements déclencheurs</h4>
+        <ul>
+          <li>Fusion ou absorption de l'entreprise</li>
+          <li>Cession de l'entreprise (transfert d'activité — art. L1224-1)</li>
+          <li>Changement d'activité principale</li>
+          <li>Scission ou modification profonde de la structure juridique</li>
+        </ul>
+      </div>
+      <div class="alert info"><span class="ai">ℹ️</span><div><strong>Procédure identique à la dénonciation :</strong> préavis de 3 mois + 12 mois de survie = 15 mois au total. L'employeur doit négocier un accord de substitution. À défaut, garantie de rémunération.</div></div>
+      <div class="kr sky"><span class="ki">↔️</span><div class="kt"><strong>Différence clé :</strong> la <em>dénonciation</em> est un acte volontaire d'une partie. La <em>mise en cause</em> est automatique — elle résulte d'un événement objectif affectant l'entreprise, sans initiative des parties.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ DÉLAIS CLÉS ══ -->
+<div class="fiche" id="recap">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 17</span><div>
+    <h2>Tableau récapitulatif des délais clés</h2>
+    <p>À retenir impérativement pour le partiel</p>
+  </div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="table-wrap"><table>
+        <thead><tr><th>Situation / règle</th><th>Délai / seuil</th><th>Note</th></tr></thead>
+        <tbody>
+          <tr><td>Préavis de dénonciation</td><td><span class="tag-key">3 mois</span></td><td>Sauf clause contraire dans l'accord</td></tr>
+          <tr><td>Survie après dénonciation ou mise en cause</td><td><span class="tag-key">12 mois</span></td><td>Réduit si accord de substitution signé avant terme</td></tr>
+          <tr><td>Total avant perte des avantages</td><td><span class="tag-key">15 mois</span></td><td>3 + 12 — garantie de rémunération ensuite</td></tr>
+          <tr><td>Durée présumée sans précision</td><td><span class="tag-key">5 ans</span></td><td>Durée légale supplétive</td></tr>
+          <tr><td>Seuil de représentativité en entreprise</td><td><span class="tag-ok">≥ 10 %</span></td><td>Suffrages exprimés au 1er tour CSE</td></tr>
+          <tr><td>Seuil de représentativité en branche</td><td><span class="tag-ok">≥ 8 %</span></td><td>Suffrages exprimés</td></tr>
+          <tr><td>Seuil pour dénoncer (syndicats — nouvelles élections)</td><td><span class="tag-key">≥ 50 %</span></td><td>Suffrages exprimés en faveur des représentatifs</td></tr>
+          <tr><td>Seuil pour signer un accord (droit commun)</td><td><span class="tag-key">≥ 50 %</span></td><td>Même base de calcul</td></tr>
+          <tr><td>Délai de contestation d'un accord collectif</td><td><span class="tag-key">2 mois</span></td><td>À compter de la notification — TJ</td></tr>
+          <tr><td>Préavis de grève — secteur public</td><td><span class="tag-ok">5 jours francs</span></td><td>Avant le début de la grève</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CAS PRATIQUE ══ -->
+<div class="cas" id="cas17">
+  <div class="cas-hd"><div class="cas-label">Cas pratique — Fiche 17</div><h3>Prime de risque · GASTON MARTIN</h3></div>
+  <div class="cas-body">
+
+    <p style="font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sky);margin-bottom:12px;">Situation 1 — Université Dauphine (prime de risque 150 €/mois)</p>
+    <p class="cas-ctx">SSL (65 %), STD (20 %), PS (3 % — non représentatif, mais signataire de l'accord sur la prime de risque de 150 €/mois). Après nouvelles élections : SSL 65 %, STD 20 %. Vous voulez dénoncer cet accord et demandez à Simone d'arrêter les versements dès le mois prochain.</p>
+
+    <div class="cas-item"><span class="cas-n">A</span><div class="cas-c">
+      <h4>Qui peut dénoncer l'accord signé par PS (aujourd'hui non représentatif) ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody">
+        <p>PS a perdu sa représentativité → il ne peut plus dénoncer l'accord. Après les nouvelles élections, ce sont les syndicats représentatifs ayant obtenu la <strong>majorité des suffrages</strong> qui peuvent dénoncer. Base de calcul : SSL (65 %) + STD (20 %) = 85 %.</p>
+        <ul style="margin-top:8px;">
+          <li><strong>SSL seul (65 % → 65/85 = 76 %) :</strong> dépasse 50 % → peut dénoncer seul ✓</li>
+          <li><strong>STD seul (20 % → 20/85 = 23,5 %) :</strong> insuffisant → ne peut pas dénoncer seul ✗</li>
+          <li><strong>L'employeur :</strong> peut toujours dénoncer seul ✓</li>
+        </ul>
+      </div>
+    </div></div>
+
+    <div class="cas-item"><span class="cas-n">B</span><div class="cas-c">
+      <h4>Simone peut-elle arrêter les versements des 150 € dès le mois prochain ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vnok">Non — 15 mois minimum</span>
+      <p>La dénonciation déclenche :</p>
+      <ol style="padding-left:18px;margin-top:6px;">
+        <li><strong>Préavis de 3 mois</strong> → la prime de 150 € est versée normalement.</li>
+        <li><strong>Survie de 12 mois</strong> → la prime continue d'être versée et l'employeur doit négocier un accord de substitution.</li>
+        <li><strong>À J+15 mois sans accord de substitution</strong> → garantie de rémunération : les 150 € s'intègrent dans la rémunération de référence et doivent être maintenus sous une forme ou une autre (indemnité différentielle).</li>
+      </ol>
+      <p style="margin-top:8px;"><strong>Conclusion :</strong> au minimum 15 mois avant toute possibilité de supprimer l'avantage — et encore, uniquement pour les nouveaux embauchés après la dénonciation.</p>
+      </div>
+    </div></div>
+
+    <div class="sep"></div>
+
+    <p style="font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sky);margin-bottom:12px;">Situation 2 — GASTON MARTIN (tracteurs de luxe)</p>
+    <p class="cas-ctx">Accord collectif signé par "DB9 for all" (75 % à l'époque), prévoyant une minoration des heures supplémentaires. Nouvelles élections : CGT 74 %, DB9 for all 18 %, syndicat Nord 8 %. Le DS CGT veut mettre fin à cet accord.</p>
+
+    <div class="cas-item"><span class="cas-n">C</span><div class="cas-c">
+      <h4>Les syndicats après les nouvelles élections : représentativité et droit de dénoncer.</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody">
+        <p><strong>Représentativité :</strong> seuil 10 % des suffrages exprimés.</p>
+        <ul style="margin-top:6px;">
+          <li>CGT : 74 % ✓ représentatif</li>
+          <li>DB9 for all : 18 % ✓ représentatif</li>
+          <li>Syndicat Nord : 8 % ✗ non représentatif</li>
+        </ul>
+        <p style="margin-top:8px;"><strong>Base des représentatifs :</strong> 74 % + 18 % = 92 %. Seuil de dénonciation = 50 % de cette base.</p>
+        <p style="margin-top:8px;"><strong>CGT seule :</strong> 74 ÷ 92 = 80,4 % → largement au-dessus du seuil de 50 % → <strong>peut dénoncer seule</strong>, même si elle n'était pas signataire de l'accord initial. Après les nouvelles élections, l'initiative appartient aux syndicats représentatifs majoritaires.</p>
+      </div>
+    </div></div>
+
+    <div class="cas-item"><span class="cas-n">D</span><div class="cas-c">
+      <h4>Révision ou dénonciation : quelle voie est la plus rapide pour la CGT ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vok">Révision — voie la plus rapide</span>
+      <p>La CGT peut demander la <strong>révision</strong> de l'accord plutôt que sa dénonciation. Avantages :</p>
+      <ul style="margin-top:6px;">
+        <li>Pas de période de survie de 15 mois</li>
+        <li>Modification directe du contenu de l'accord avec DB9 for all</li>
+        <li>Entrée en vigueur immédiate de l'avenant de révision</li>
+      </ul>
+      <p style="margin-top:8px;"><strong>Condition :</strong> DB9 for all doit accepter de négocier. Si les deux syndicats signent un avenant rétablissant les majorations légales (25 % et 50 %), c'est la fin immédiate de la minoration, sans attendre 15 mois.</p>
+      <p style="margin-top:8px;"><strong>Si DB9 for all refuse :</strong> la CGT peut recourir à la dénonciation (mécanisme des 15 mois) — c'est plus long mais ne nécessite pas le consentement de DB9.</p>
+      </div>
+    </div></div>
+
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">Dauphine — Relations Collectives de Travail 2025–2026 · Fiche 17 · <a href="index.html" style="color:var(--sky);text-decoration:none;">← Retour à l'accueil</a></footer>
+<script>
+function tog(btn){btn.classList.toggle('open');btn.nextElementSibling.classList.toggle('vis');}
+const links=document.querySelectorAll('.nav-link');
+const ids=['duree','revision','denonciation','mise-en-cause','recap','cas17'];
+window.addEventListener('scroll',()=>{let a=0;ids.forEach((id,i)=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<=90)a=i;});links.forEach((l,i)=>l.classList.toggle('active',i===a));});
+</script>
+</body>
+</html>

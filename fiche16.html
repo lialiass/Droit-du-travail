@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiche 16 — La détermination des accords applicables</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#13141a;--bg2:#1a1c25;--bg3:#20222e;--bg4:#272a38;--surface:#1e2030;--border:#2e3148;--border2:#3a3f60;--text:#e8eaf0;--text-muted:#8b90a8;--text-dim:#5c6080;--blue:#4f8ef7;--blue-dim:#1e2d52;--green:#3ecf8e;--green-dim:#14352a;--red:#f16b6b;--red-dim:#3a1a1a;--amber:#f5a623;--amber-dim:#332312;--purple:#a78bfa;--purple-dim:#231d40;--rose:#fb7185;--rose-dim:#3a0f1a;--r:10px;--rl:14px;--rs:6px;}
+*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.7;}
+.site-header{background:linear-gradient(135deg,#0d0f1a 0%,#1a0d18 55%,#200f1e 100%);border-bottom:1px solid var(--border);padding:2.5rem 2rem 2rem;position:relative;overflow:hidden;}
+.site-header::before{content:'';position:absolute;top:-60px;right:-40px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(251,113,133,.06) 0%,transparent 70%);}
+.header-inner{max-width:880px;margin:0 auto;position:relative;z-index:1;}
+.back-link{display:inline-flex;align-items:center;gap:6px;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);text-decoration:none;margin-bottom:14px;transition:color .2s;}.back-link:hover{color:var(--rose);}
+.header-label{font-family:'Syne',sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);opacity:.85;margin-bottom:8px;}
+.header-title{font-family:'Syne',sans-serif;font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:#fff;line-height:1.15;margin-bottom:6px;}
+.header-sub{font-size:13px;color:var(--text-muted);font-weight:300;}
+.nav-bar{background:rgba(19,20,26,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:0 2rem;position:sticky;top:0;z-index:100;}
+.nav-inner{max-width:880px;margin:0 auto;display:flex;overflow-x:auto;}
+.nav-link{font-family:'Syne',sans-serif;font-size:12px;font-weight:600;padding:13px 16px;color:var(--text-muted);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;transition:color .2s;}.nav-link:hover{color:var(--rose);}.nav-link.active{color:var(--rose);border-bottom-color:var(--rose);}
+.main{max-width:880px;margin:0 auto;padding:2.5rem 2rem 5rem;}
+.fiche{background:var(--surface);border-radius:var(--rl);border:1px solid var(--border);overflow:hidden;margin-bottom:2rem;}
+.fiche-hd{padding:1.4rem 2rem 1.2rem;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:1rem;background:var(--bg3);}
+.fiche-num{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:5px;white-space:nowrap;margin-top:3px;background:var(--rose);color:#1a0008;}
+.fiche-hd h2{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:3px;}
+.fiche-hd p{font-size:13px;color:var(--text-muted);font-weight:300;}
+.fiche-body{padding:2rem;}
+.section{margin-bottom:1.8rem;}.section:last-child{margin-bottom:0;}
+.st{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--border);}
+.card{border-radius:var(--r);padding:1rem 1.2rem;border:1px solid var(--border);margin-bottom:10px;background:var(--bg3);}
+.card.rose{background:var(--rose-dim);border-color:rgba(251,113,133,.25);}.card.rose h4{color:#fda4af;}
+.card.blue{background:var(--blue-dim);border-color:rgba(79,142,247,.25);}.card.blue h4{color:#9dbffa;}
+.card.green{background:var(--green-dim);border-color:rgba(62,207,142,.25);}.card.green h4{color:#7de8bd;}
+.card.red{background:var(--red-dim);border-color:rgba(241,107,107,.25);}.card.red h4{color:#f5a0a0;}
+.card.amber{background:var(--amber-dim);border-color:rgba(245,166,35,.25);}.card.amber h4{color:#f5c96a;}
+.card.gray{background:var(--bg4);border-color:var(--border2);}
+.card h4{font-family:'Syne',sans-serif;font-size:13.5px;font-weight:700;margin-bottom:7px;color:#fff;}
+.card p,.card li{font-size:13.5px;color:var(--text-muted);line-height:1.6;}
+.card ul,.card ol{padding-left:16px;}.card li{margin-bottom:3px;}
+.alert{display:flex;gap:10px;padding:10px 14px;border-radius:var(--rs);margin:10px 0;font-size:13px;line-height:1.6;}
+.alert .ai{font-size:14px;flex-shrink:0;margin-top:2px;}
+.alert.warn{background:var(--amber-dim);border-left:2px solid var(--amber);color:#f5c97a;}
+.alert.info{background:var(--blue-dim);border-left:2px solid #4f8ef7;color:#9dbffa;}
+.alert.success{background:var(--green-dim);border-left:2px solid var(--green);color:#7de8bd;}
+.alert.danger{background:var(--red-dim);border-left:2px solid var(--red);color:#f5a0a0;}
+.alert.rose{background:var(--rose-dim);border-left:2px solid var(--rose);color:#fda4af;}
+.alert strong{font-weight:500;color:inherit;}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;}
+@media(max-width:660px){.g2,.g3{grid-template-columns:1fr;}}
+.kr{background:var(--bg3);border:1px solid;border-radius:var(--r);padding:1rem 1.3rem;display:flex;gap:12px;align-items:flex-start;margin:12px 0;}
+.kr .ki{font-size:18px;flex-shrink:0;}.kr .kt{font-size:14px;color:var(--text);line-height:1.65;}
+.kr.rose{border-color:var(--rose);}.kr.rose .kt strong{color:var(--rose);}
+.kr.amber{border-color:var(--amber);}.kr.amber .kt strong{color:var(--amber);}
+.kr.red{border-color:var(--red);}.kr.red .kt strong{color:var(--red);}
+.table-wrap{overflow-x:auto;border-radius:var(--r);border:1px solid var(--border);}
+table{width:100%;border-collapse:collapse;font-size:13px;}
+th{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--bg4);color:var(--text-dim);padding:9px 12px;text-align:left;border-bottom:1px solid var(--border);}
+td{padding:9px 12px;border-bottom:1px solid var(--border);vertical-align:top;color:var(--text-muted);}
+tr:last-child td{border-bottom:none;}tr:hover td{background:var(--bg4);}
+td strong{color:var(--text);}
+/* PYRAMIDE */
+.pyramide{display:flex;flex-direction:column;align-items:center;gap:3px;margin:1.2rem 0;}
+.pyr-row{display:flex;align-items:center;justify-content:space-between;padding:9px 16px;border-radius:6px;font-family:'Syne',sans-serif;font-size:12px;font-weight:700;color:#fff;letter-spacing:.02em;}
+.pyr-note{font-size:10px;font-weight:400;opacity:.72;font-family:'DM Sans',sans-serif;}
+/* BLOCS GRID */
+.blocs-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:12px 0;}
+@media(max-width:680px){.blocs-grid{grid-template-columns:1fr;}}
+.bloc{border-radius:var(--r);overflow:hidden;border:1px solid var(--border);}
+.bloc-head{font-family:'Syne',sans-serif;font-size:13px;font-weight:700;padding:10px 14px;text-align:center;}
+.bloc-sub{font-family:'Syne',sans-serif;font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;text-align:center;border-bottom:1px solid rgba(255,255,255,.08);}
+.bloc-body{padding:12px 14px;background:var(--bg3);}
+.bloc-body ul{padding-left:14px;}.bloc-body li{font-size:12.5px;color:var(--text-muted);margin-bottom:4px;line-height:1.5;}
+.bloc-verdict{font-size:11px;padding:8px 14px;font-family:'Syne',sans-serif;font-weight:700;text-align:center;}
+.b1 .bloc-head,.b1 .bloc-sub{background:rgba(241,107,107,.2);color:#f5a0a0;}
+.b1 .bloc-verdict{background:rgba(241,107,107,.1);color:var(--red);}
+.b2 .bloc-head,.b2 .bloc-sub{background:rgba(245,166,35,.2);color:#f5c96a;}
+.b2 .bloc-verdict{background:rgba(245,166,35,.1);color:var(--amber);}
+.b3 .bloc-head,.b3 .bloc-sub{background:rgba(62,207,142,.2);color:#7de8bd;}
+.b3 .bloc-verdict{background:rgba(62,207,142,.1);color:var(--green);}
+/* STEPS */
+.steps{display:flex;flex-direction:column;gap:0;margin:12px 0;}
+.step{display:flex;gap:14px;padding:12px 0;position:relative;}
+.step:not(:last-child)::after{content:'';position:absolute;left:13px;top:44px;bottom:-12px;width:2px;background:var(--border2);}
+.step-num{width:28px;height:28px;border-radius:50%;background:var(--rose-dim);border:1px solid rgba(251,113,133,.4);color:var(--rose);font-family:'Syne',sans-serif;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;position:relative;z-index:1;}
+.step-body{font-size:13.5px;color:var(--text-muted);line-height:1.6;padding-top:2px;}.step-body strong{color:var(--text);}
+/* FLOW */
+.flow{display:flex;flex-direction:column;gap:0;margin:10px 0;}
+.flow-step{display:flex;gap:14px;padding:10px 0;position:relative;}
+.flow-step:not(:last-child)::after{content:'';position:absolute;left:13px;top:42px;bottom:-10px;width:2px;background:var(--border2);}
+.flow-num{width:28px;height:28px;border-radius:50%;background:var(--rose-dim);border:1px solid rgba(251,113,133,.4);color:var(--rose);font-family:'Syne',sans-serif;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;position:relative;z-index:1;}
+.flow-content{font-size:13px;color:var(--text-muted);line-height:1.6;padding-top:3px;}.flow-content strong{color:var(--text);}
+/* APC BOX */
+.apc-box{background:var(--bg3);border:1px solid var(--border2);border-radius:var(--r);overflow:hidden;margin:12px 0;}
+.apc-head{background:var(--rose-dim);border-bottom:1px solid rgba(251,113,133,.25);padding:10px 16px;font-family:'Syne',sans-serif;font-size:12px;font-weight:700;color:#fda4af;letter-spacing:.06em;text-transform:uppercase;}
+.apc-body{padding:14px 16px;}
+/* CAS PRATIQUE */
+.cas{background:var(--surface);border-radius:var(--rl);border:1px solid var(--border);overflow:hidden;margin-bottom:1.5rem;}
+.cas-hd{background:linear-gradient(135deg,#0d0f1a,#151a32);border-bottom:1px solid var(--border);padding:1.4rem 2rem;}
+.cas-label{font-family:'Syne',sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--purple);margin-bottom:5px;}
+.cas-hd h3{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;color:#fff;}
+.cas-body{padding:1.75rem 2rem;}
+.cas-ctx{font-size:13.5px;color:var(--text-muted);margin-bottom:1.4rem;line-height:1.65;background:var(--bg4);border-radius:var(--rs);padding:12px 14px;border-left:2px solid var(--purple);}
+.cas-item{display:flex;gap:12px;margin-bottom:1.4rem;}.cas-item:last-child{margin-bottom:0;}
+.cas-n{width:26px;height:26px;background:var(--purple-dim);border:1px solid rgba(167,139,250,.4);color:var(--purple);border-radius:50%;font-family:'Syne',sans-serif;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+.cas-c{flex:1;}.cas-c h4{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;margin-bottom:6px;color:#dde0f0;}
+.cas-c p{font-size:13.5px;color:var(--text-muted);line-height:1.6;}
+.ctoggle{width:100%;background:var(--bg4);border:1px solid var(--border2);border-radius:var(--rs);padding:9px 14px;text-align:left;cursor:pointer;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;color:var(--text-dim);letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;justify-content:space-between;transition:background .15s;margin-top:10px;}
+.ctoggle:hover{background:var(--bg3);}.ctoggle.open{border-radius:var(--rs) var(--rs) 0 0;border-bottom-color:transparent;color:var(--purple);}
+.ctoggle .arr{transition:transform .22s;}.ctoggle.open .arr{transform:rotate(180deg);}
+.cbody{display:none;border:1px solid var(--border2);border-top:none;border-radius:0 0 var(--rs) var(--rs);padding:1rem 1.2rem;background:var(--bg3);}
+.cbody.vis{display:block;}.cbody p,.cbody li{font-size:13.5px;color:var(--text-muted);line-height:1.65;}
+.cbody ul,.cbody ol{padding-left:18px;margin:6px 0;}.cbody li{margin-bottom:4px;}.cbody strong{color:var(--text);font-weight:500;}
+.verdict{display:inline-block;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;margin-bottom:10px;}
+.vok{background:var(--green-dim);color:var(--green);}.vnok{background:var(--red-dim);color:var(--red);}.vmix{background:var(--amber-dim);color:var(--amber);}
+.sep{height:1px;background:var(--border);margin:1.5rem 0;}
+.site-footer{border-top:1px solid var(--border);padding:1.2rem 2rem;text-align:center;font-size:12px;color:var(--text-dim);font-family:'Syne',sans-serif;}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="back-link" href="index.html">← Toutes les fiches</a>
+    <div class="header-label">Fiche 16 — Détermination des accords applicables</div>
+    <h1 class="header-title">La détermination des accords applicables</h1>
+    <p class="header-sub">Convention collective · Hiérarchie des normes · 3 blocs · Contrat de travail · APC</p>
+  </div>
+</header>
+<nav class="nav-bar"><div class="nav-inner">
+  <a class="nav-link active" href="#convention">Convention applicable</a>
+  <a class="nav-link" href="#hierarchie">Hiérarchie</a>
+  <a class="nav-link" href="#blocs">3 blocs</a>
+  <a class="nav-link" href="#contrat">Contrat &amp; APC</a>
+  <a class="nav-link" href="#cas16">Cas pratique</a>
+</div></nav>
+<main class="main">
+
+<!-- ══ CONVENTION COLLECTIVE ══ -->
+<div class="fiche" id="convention">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 16</span><div>
+    <h2>Déterminer la convention collective applicable</h2>
+    <p>Extension · Élargissement · Méthode en 3 étapes</p>
+  </div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="alert rose"><span class="ai">📋</span><span>La convention collective est négociée au niveau d'une <strong>branche professionnelle</strong> pour limiter les distorsions de concurrence : si toutes les entreprises du même secteur appliquent les mêmes minima, aucune ne peut gagner un marché en sous-rémunérant ses salariés (logique anti-dumping social).</span></div>
+
+      <div class="st" style="margin-top:1.2rem;">Extension et élargissement</div>
+      <div class="g2">
+        <div class="card rose">
+          <h4>Extension (art. L2261-15)</h4>
+          <p>Le Ministère du Travail rend par arrêté une convention collective applicable à <strong>toutes les entreprises</strong> de la branche, même non signataires. Environ <strong>96 % des salariés français</strong> sont couverts par une convention étendue.</p>
+        </div>
+        <div class="card rose">
+          <h4>Élargissement</h4>
+          <p>Extension géographique (à un autre territoire) ou professionnelle (à d'autres branches dépourvues de convention propre) d'une convention existante.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="st">Méthode en 3 étapes pour identifier la convention applicable</div>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><div class="step-body"><strong>Identifier l'activité principale</strong><br>Entreprises industrielles : activité occupant le <strong>plus grand nombre de salariés</strong>. Entreprises commerciales : activité générant le <strong>plus grand CA</strong>. Le code APE/NAF n'a qu'une valeur indicative — l'activité réelle prime toujours.</div></div>
+        <div class="step"><div class="step-num">2</div><div class="step-body"><strong>Vérifier le champ d'application professionnel</strong><br>Faire correspondre l'activité principale avec le champ d'activité défini dans la convention (souvent l'article 1er). La convention s'applique à <strong>tout le personnel</strong>, quelle que soit leur fonction individuelle.</div></div>
+        <div class="step"><div class="step-num">3</div><div class="step-body"><strong>Vérifier le champ géographique</strong><br>On applique la convention collective du <strong>siège social</strong> pour tous les salariés sur le territoire national, y compris dans les établissements situés dans d'autres régions.</div></div>
+      </div>
+      <div class="alert info"><span class="ai">ℹ️</span><div><strong>Principe : une seule convention par entreprise.</strong> Exception : si l'entreprise comporte un <em>centre autonome</em> ayant une activité indépendante (ex. une cantine gérée en régie), une autre convention peut s'appliquer à cet établissement.</div></div>
+      <div class="alert danger"><span class="ai">❗</span><div><strong>Mauvaise convention appliquée :</strong> le salarié peut invoquer les dispositions les plus favorables entre les deux conventions et demander un <strong>rattrapage de salaire sur 3 ans</strong> (prescription triennale).</div></div>
+    </div>
+
+    <div class="section">
+      <div class="st">Exemples de conventions collectives notables</div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Secteur / entreprise</th><th>Convention collective applicable</th></tr></thead>
+        <tbody>
+          <tr><td>Microsoft, ESN, éditeurs logiciels</td><td>CCN SYNTEC (ingénierie, numérique, conseil)</td></tr>
+          <tr><td>KPMG, cabinets d'audit</td><td>CCN des cabinets d'experts-comptables et commissaires aux comptes</td></tr>
+          <tr><td>Restaurant face à Dauphine</td><td>CCN des hôtels, cafés, restaurants (HCR)</td></tr>
+          <tr><td>Boucherie</td><td>CCN de la boucherie, boucherie-charcuterie</td></tr>
+          <tr><td>Garage Renault</td><td>CCN des services de l'automobile</td></tr>
+          <tr><td>SA Stade Français Paris</td><td>CCN du sport</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ HIÉRARCHIE ══ -->
+<div class="fiche" id="hierarchie">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 16</span><div>
+    <h2>La hiérarchie des normes</h2>
+    <p>Ordonnances Macron 2017 · Pyramide des sources</p>
+  </div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="pyramide">
+        <div class="pyr-row" style="width:210px;background:#8b1a10;">Constitution &amp; Droit européen <span class="pyr-note">Intangible</span></div>
+        <div class="pyr-row" style="width:280px;background:#a82215;">Loi — dispositions d'ordre public <span class="pyr-note">Non dérogeable</span></div>
+        <div class="pyr-row" style="width:350px;background:#1e3a8a;">Convention collective de branche <span class="pyr-note">Bloc 1 : prime toujours</span></div>
+        <div class="pyr-row" style="width:430px;background:#2563a8;">Accord de groupe / entreprise / établissement <span class="pyr-note">Bloc 3 : prime sur branche</span></div>
+        <div class="pyr-row" style="width:500px;background:#14532a;">Contrat de travail individuel <span class="pyr-note">Ne peut déroger en moins-disant</span></div>
+      </div>
+      <div class="alert rose"><span class="ai">⚖️</span><span>Depuis les ordonnances Macron (2017) : <strong>dispositions d'ordre public</strong> (aucun accord ne peut déroger) · <strong>champ de la négociation</strong> (adaptation possible) · <strong>règles supplétives</strong> (à défaut d'accord). Les accords ne peuvent jamais déroger aux règles d'ordre public.</span></div>
+    </div>
+
+    <div class="section">
+      <div class="st">Accord de groupe / entreprise / établissement</div>
+      <div class="g2">
+        <div class="card blue">
+          <h4>Clause de substitution</h4>
+          <p>Un accord de niveau supérieur (ex. groupe) peut prévoir qu'il se substitue aux accords de niveau inférieur (entreprise ou établissement). L'accord supérieur remplace alors intégralement les accords inférieurs.</p>
+        </div>
+        <div class="card blue">
+          <h4>Sans clause de substitution</h4>
+          <p>Appliquer le <strong>principe de faveur</strong> — on applique la disposition la plus favorable aux salariés parmi les accords concurrents au même niveau.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 3 BLOCS ══ -->
+<div class="fiche" id="blocs">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 16</span><div>
+    <h2>Les 3 blocs — branche vs accord d'entreprise</h2>
+    <p>Astuce : identifier le bon bloc en 10 secondes</p>
+  </div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="blocs-grid">
+        <div class="bloc b1">
+          <div class="bloc-head b1">BLOC 1</div>
+          <div class="bloc-sub b1">Branche prime TOUJOURS</div>
+          <div class="bloc-body"><ul>
+            <li>Salaires minima hiérarchiques</li>
+            <li>Classifications professionnelles</li>
+            <li>Mutualisation financement formation</li>
+            <li>Garanties collectives de prévoyance</li>
+          </ul></div>
+          <div class="bloc-verdict b1">L'accord d'entreprise ne peut JAMAIS déroger en défaveur</div>
+        </div>
+        <div class="bloc b2">
+          <div class="bloc-head b2">BLOC 2</div>
+          <div class="bloc-sub b2">Branche prime SI elle le prévoit</div>
+          <div class="bloc-body"><ul>
+            <li>Pénibilité</li>
+            <li>Salissure / travaux dangereux</li>
+            <li>Thèmes listés par la loi pouvant faire l'objet d'une <em>clause de verrouillage</em> dans l'accord de branche</li>
+          </ul></div>
+          <div class="bloc-verdict b2">Branche prime seulement si elle a expressément verrouillé le thème</div>
+        </div>
+        <div class="bloc b3">
+          <div class="bloc-head b3">BLOC 3</div>
+          <div class="bloc-sub b3">Accord d'entreprise prime</div>
+          <div class="bloc-body"><ul>
+            <li>Temps de travail (durée, organisation)</li>
+            <li>Congés payés et RTT</li>
+            <li>Primes et accessoires de salaire</li>
+            <li>Tout thème non visé dans les blocs 1 et 2</li>
+          </ul></div>
+          <div class="bloc-verdict b3">L'accord d'entreprise prime, même s'il est MOINS favorable</div>
+        </div>
+      </div>
+
+      <div class="kr rose"><span class="ki">⚡</span><div class="kt"><strong>Astuce partiel — identifier le bon bloc en 10 secondes :</strong><br>Congés, HS, RTT, primes, temps de travail → <strong>Bloc 3</strong> → accord d'entreprise prime.<br>Salaire minimum, classification → <strong>Bloc 1</strong> → branche prime toujours.<br>Pénibilité → <strong>Bloc 2</strong> → vérifier si la branche a verrouillé.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CONTRAT & APC ══ -->
+<div class="fiche" id="contrat">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 16</span><div>
+    <h2>La place du contrat de travail</h2>
+    <p>Hiérarchie · Accord de performance collective (APC)</p>
+  </div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="kr red"><span class="ki">📄</span><div class="kt">Le contrat de travail est au bas de la hiérarchie. <strong>Il ne peut pas déroger aux accords collectifs applicables dans un sens défavorable aux salariés.</strong> Les clauses contractuelles moins favorables sont remplacées de plein droit par les dispositions conventionnelles.</div></div>
+
+      <div class="alert info" style="margin-top:10px;"><span class="ai">ℹ️</span><div><strong>Exception :</strong> l'accord collectif peut s'imposer au contrat dans deux cas : organisation du temps de travail sur une période supérieure à la semaine (annualisation) ; accord de performance collective (APC).</div></div>
+    </div>
+
+    <div class="section">
+      <div class="st">L'accord de performance collective (APC)</div>
+      <div class="apc-box">
+        <div class="apc-head">Accord de performance collective — mécanisme</div>
+        <div class="apc-body">
+          <p style="font-size:13.5px;color:var(--text-muted);margin-bottom:12px;">L'APC permet à l'employeur, pour <strong>maintenir l'emploi ou préserver la compétitivité</strong>, de modifier unilatéralement les contrats de travail, même dans un sens défavorable.</p>
+          <div class="flow">
+            <div class="flow-step"><div class="flow-num">1</div><div class="flow-content"><strong>Conclusion de l'APC</strong> — par les règles de droit commun (majorité 50 %)</div></div>
+            <div class="flow-step"><div class="flow-num">2</div><div class="flow-content"><strong>Information individuelle</strong> — l'employeur informe chaque salarié concerné de la modification de son contrat</div></div>
+            <div class="flow-step"><div class="flow-num">3</div><div class="flow-content"><strong>Délai de 1 mois</strong> — le salarié peut accepter ou refuser la modification</div></div>
+            <div class="flow-step"><div class="flow-num">4</div><div class="flow-content"><strong>En cas de refus</strong> — licenciement fondé sur une <em>cause réelle et sérieuse sui generis</em>, distinct du licenciement économique. Les obligations du licenciement éco (PSE, priorité de réembauche…) ne s'appliquent pas.</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="alert danger"><span class="ai">❗</span><span><strong>Distinction APC / licenciement économique :</strong> le licenciement du salarié refusant l'APC est fondé sur une cause réelle et sérieuse <em>spécifique</em> — ce n'est pas un licenciement économique. C'est une voie dérogatoire puissante pour l'employeur.</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CAS PRATIQUE ══ -->
+<div class="cas" id="cas16">
+  <div class="cas-hd"><div class="cas-label">Cas pratique — Fiche 16</div><h3>Congés Dauphine · Audit CHAUD DEVANT</h3></div>
+  <div class="cas-body">
+
+    <p style="font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--rose);margin-bottom:12px;">Situation 1 — Congés payés : branche vs accord d'entreprise</p>
+    <div class="cas-item"><span class="cas-n">A</span><div class="cas-c">
+      <h4>Un accord d'entreprise prévoit 5 semaines de congés. La convention de branche prévoit 6 semaines. Les salariés invoquent le "principe de faveur" pour exiger 6 semaines. Ont-ils raison ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vnok">Non — Bloc 3, accord d'entreprise prime</span>
+      <p>Les congés payés relèvent de l'organisation du temps de travail → <strong>Bloc 3</strong>. Dans le Bloc 3, l'accord d'entreprise prime sur la convention de branche, <em>même s'il est moins favorable</em>. Le principe de faveur absolu qui existait avant 2017 ne s'applique plus dans les matières du Bloc 3 depuis les ordonnances Macron. Les 5 semaines de l'accord d'entreprise s'imposent.</p>
+      <p style="margin-top:8px;"><strong>Exception :</strong> si les semaines supplémentaires avaient été rattachées à une classification ou à un salaire minimum (Bloc 1), la branche aurait primé. Pas le cas ici.</p></div>
+    </div></div>
+
+    <div class="sep"></div>
+    <p style="font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--rose);margin-bottom:12px;">Situation 2 — Audit du contrat CHAUD DEVANT (Mme Geley)</p>
+    <p class="cas-ctx">La SARL CHAUD DEVANT (vente et installation d'équipements de chauffage) a conclu un CDI avec Mme Geley, "Commerciale Experte" niveau IV, coeff. 300, 2 000 € bruts, forfait 218 jours, période d'essai 4 mois renouvelable, clause de non-concurrence à 35 % du salaire, clause de mobilité Bretagne/Normandie/Centre/Champagne-Ardenne. Identifiez les risques.</p>
+
+    <div class="cas-item"><span class="cas-n">B</span><div class="cas-c">
+      <h4>La bonne convention collective est-elle appliquée ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vmix">Risque à vérifier</span>
+      <p>Le contrat mentionne la CCN de l'aéraulique (installation sans fabrication). L'activité de CHAUD DEVANT est la vente <em>et</em> l'installation de chauffage. Si l'activité principale est davantage commerciale (vente), une autre CCN pourrait s'appliquer (ex. CCN du Commerce). Risque : rattrapage de salaire sur 3 ans si mauvaise convention.</p></div>
+    </div></div>
+
+    <div class="cas-item"><span class="cas-n">C</span><div class="cas-c">
+      <h4>Le forfait jour de 218 jours est-il valide ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vnok">Risque majeur</span>
+      <p>Un forfait-jours nécessite un <strong>accord collectif valide</strong> (branche ou entreprise) prévoyant expressément le dispositif et comportant des garanties sur le suivi de la charge de travail (entretien annuel, dispositif d'alerte). Si aucun accord valide n'existe, le forfait est nul → Mme Geley peut demander le décompte de toutes ses heures en heures supplémentaires sur <strong>3 ans</strong> — risque financier très élevé.</p></div>
+    </div></div>
+
+    <div class="cas-item"><span class="cas-n">D</span><div class="cas-c">
+      <h4>Le salaire de 2 000 € est-il conforme au minimum conventionnel ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vmix">À vérifier — Bloc 1</span>
+      <p>Les salaires minima hiérarchiques relèvent du <strong>Bloc 1</strong> : la branche prime toujours. Si le minimum conventionnel pour le niveau IV / coefficient 300 dépasse 2 000 €, l'employeur est en infraction → rappel de salaire sur 3 ans. L'accord d'entreprise ou le contrat ne peut pas y déroger en moins-disant.</p></div>
+    </div></div>
+
+    <div class="cas-item"><span class="cas-n">E</span><div class="cas-c">
+      <h4>La clause de non-concurrence (35 % du salaire) est-elle valide ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vmix">Limite — dérisoire possible</span>
+      <p>La jurisprudence exige une contrepartie <strong>significative et non dérisoire</strong>. 35 % est à la limite : certains arrêts ont jugé dérisoire une contrepartie inférieure à 1/3 du salaire. Si jugée nulle, la clause est réputée non écrite : Mme Geley serait libre de concurrencer l'entreprise, et l'employeur perd le bénéfice de la clause sans que cela ouvre automatiquement des D&amp;I pour la salariée.</p></div>
+    </div></div>
+
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">Dauphine — Relations Collectives de Travail 2025–2026 · Fiche 16 · <a href="index.html" style="color:var(--rose);text-decoration:none;">← Retour à l'accueil</a></footer>
+<script>
+function tog(btn){btn.classList.toggle('open');btn.nextElementSibling.classList.toggle('vis');}
+const links=document.querySelectorAll('.nav-link');
+const ids=['convention','hierarchie','blocs','contrat','cas16'];
+window.addEventListener('scroll',()=>{let a=0;ids.forEach((id,i)=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<=90)a=i;});links.forEach((l,i)=>l.classList.toggle('active',i===a));});
+</script>
+</body>
+</html>

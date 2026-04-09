@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiche 10 — La représentativité syndicale</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#13141a;--bg2:#1a1c25;--bg3:#20222e;--bg4:#272a38;--surface:#1e2030;--border:#2e3148;--border2:#3a3f60;--text:#e8eaf0;--text-muted:#8b90a8;--text-dim:#5c6080;--blue:#4f8ef7;--blue-dim:#1e2d52;--green:#3ecf8e;--green-dim:#14352a;--red:#f16b6b;--red-dim:#3a1a1a;--amber:#f5a623;--amber-dim:#332312;--purple:#a78bfa;--purple-dim:#231d40;--r:10px;--rl:14px;--rs:6px;}
+*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.7;}
+.site-header{background:linear-gradient(135deg,#0d0f1a 0%,#14102a 55%,#191233 100%);border-bottom:1px solid var(--border);padding:2.5rem 2rem 2rem;position:relative;overflow:hidden;}
+.site-header::before{content:'';position:absolute;top:-60px;right:-40px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,0.07) 0%,transparent 70%);}
+.header-inner{max-width:880px;margin:0 auto;position:relative;z-index:1;}
+.back-link{display:inline-flex;align-items:center;gap:6px;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);text-decoration:none;margin-bottom:14px;transition:color .2s;}.back-link:hover{color:var(--purple);}
+.header-label{font-family:'Syne',sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--purple);opacity:.8;margin-bottom:8px;}
+.header-title{font-family:'Syne',sans-serif;font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:#fff;line-height:1.15;margin-bottom:6px;}
+.header-sub{font-size:13px;color:var(--text-muted);font-weight:300;}
+.nav-bar{background:rgba(19,20,26,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:0 2rem;position:sticky;top:0;z-index:100;}
+.nav-inner{max-width:880px;margin:0 auto;display:flex;overflow-x:auto;}
+.nav-link{font-family:'Syne',sans-serif;font-size:12px;font-weight:600;padding:13px 16px;color:var(--text-muted);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;transition:color .2s;}.nav-link:hover{color:var(--purple);}.nav-link.active{color:var(--purple);border-bottom-color:var(--purple);}
+.main{max-width:880px;margin:0 auto;padding:2.5rem 2rem 5rem;}
+.fiche{background:var(--surface);border-radius:var(--rl);border:1px solid var(--border);overflow:hidden;margin-bottom:2rem;}
+.fiche-hd{padding:1.4rem 2rem 1.2rem;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:1rem;background:var(--bg3);}
+.fiche-num{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:5px;white-space:nowrap;margin-top:3px;background:var(--purple);color:#0f0a28;}
+.fiche-hd h2{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:3px;}
+.fiche-hd p{font-size:13px;color:var(--text-muted);font-weight:300;}
+.fiche-body{padding:2rem;}
+.section{margin-bottom:1.8rem;}.section:last-child{margin-bottom:0;}
+.st{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--border);}
+.def-box{background:var(--purple-dim);border:1px solid rgba(167,139,250,.3);border-radius:var(--r);padding:1.1rem 1.3rem;margin-bottom:1rem;}
+.def-box .dl{font-family:'Syne',sans-serif;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--purple);margin-bottom:6px;}
+.def-box p{font-size:14.5px;color:#d4c8fa;line-height:1.65;}
+.card{border-radius:var(--r);padding:1rem 1.2rem;border:1px solid var(--border);margin-bottom:10px;background:var(--bg3);}
+.card.purple{background:var(--purple-dim);border-color:rgba(167,139,250,.25);}.card.purple h4{color:#c4b5fd;}
+.card.green{background:var(--green-dim);border-color:rgba(62,207,142,.25);}.card.green h4{color:#7de8bd;}
+.card.amber{background:var(--amber-dim);border-color:rgba(245,166,35,.25);}.card.amber h4{color:#f5c96a;}
+.card.gray{background:var(--bg4);border-color:var(--border2);}
+.card h4{font-family:'Syne',sans-serif;font-size:13.5px;font-weight:700;margin-bottom:7px;color:#fff;}
+.card p,.card li{font-size:13.5px;color:var(--text-muted);line-height:1.6;}
+.card ul,.card ol{padding-left:16px;}.card li{margin-bottom:3px;}
+.alert{display:flex;gap:10px;padding:10px 14px;border-radius:var(--rs);margin:10px 0;font-size:13px;line-height:1.6;}
+.alert .ai{font-size:14px;flex-shrink:0;margin-top:2px;}
+.alert.warn{background:var(--amber-dim);border-left:2px solid var(--amber);color:#f5c97a;}
+.alert.info{background:var(--blue-dim);border-left:2px solid #4f8ef7;color:#9dbffa;}
+.alert.success{background:var(--green-dim);border-left:2px solid var(--green);color:#7de8bd;}
+.alert.danger{background:var(--red-dim);border-left:2px solid var(--red);color:#f5a0a0;}
+.alert strong{font-weight:500;color:inherit;}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}@media(max-width:580px){.g2{grid-template-columns:1fr;}}
+.kr{background:var(--bg3);border:1px solid;border-radius:var(--r);padding:1rem 1.3rem;display:flex;gap:12px;align-items:flex-start;margin:12px 0;}
+.kr .ki{font-size:18px;flex-shrink:0;}.kr .kt{font-size:14px;color:var(--text);line-height:1.65;}
+.kr.purple{border-color:var(--purple);}.kr.purple .kt strong{color:var(--purple);}
+.kr.amber{border-color:var(--amber);}.kr.amber .kt strong{color:var(--amber);}
+.num-c{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);padding:12px 14px;}
+.num-b{width:28px;height:28px;border-radius:50%;background:var(--purple-dim);border:1px solid rgba(167,139,250,.4);color:var(--purple);font-family:'Syne',sans-serif;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+.num-cnt{flex:1;}.num-cnt h4{font-family:'Syne',sans-serif;font-size:13.5px;font-weight:700;color:#fff;margin-bottom:4px;}
+.num-cnt p,.num-cnt li{font-size:13px;color:var(--text-muted);line-height:1.6;}.num-cnt ul{padding-left:14px;}
+.bnew{font-size:10px;background:var(--amber-dim);color:var(--amber);border:1px solid rgba(245,166,35,.35);padding:1px 7px;border-radius:20px;font-weight:700;font-family:'Syne',sans-serif;margin-left:6px;vertical-align:middle;}
+.table-wrap{overflow-x:auto;border-radius:var(--r);border:1px solid var(--border);}
+table{width:100%;border-collapse:collapse;font-size:13.5px;}
+th{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--bg4);color:var(--text-dim);padding:10px 14px;text-align:left;border-bottom:1px solid var(--border);}
+td{padding:9px 14px;border-bottom:1px solid var(--border);vertical-align:middle;color:var(--text-muted);}
+tr:last-child td{border-bottom:none;}tr:hover td{background:var(--bg4);}
+.cas{background:var(--surface);border-radius:var(--rl);border:1px solid var(--border);overflow:hidden;margin-bottom:1.5rem;}
+.cas-hd{background:linear-gradient(135deg,#0d0f1a,#151a32);border-bottom:1px solid var(--border);padding:1.4rem 2rem;}
+.cas-label{font-family:'Syne',sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--purple);margin-bottom:5px;}
+.cas-hd h3{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;color:#fff;}
+.cas-body{padding:1.75rem 2rem;}
+.cas-ctx{font-size:13.5px;color:var(--text-muted);margin-bottom:1.4rem;line-height:1.65;background:var(--bg4);border-radius:var(--rs);padding:12px 14px;border-left:2px solid var(--purple);}
+.cas-item{display:flex;gap:12px;margin-bottom:1.4rem;}.cas-item:last-child{margin-bottom:0;}
+.cas-n{width:26px;height:26px;background:var(--purple-dim);border:1px solid rgba(167,139,250,.4);color:var(--purple);border-radius:50%;font-family:'Syne',sans-serif;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+.cas-c{flex:1;}.cas-c h4{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;margin-bottom:6px;color:#dde0f0;}
+.cas-c p{font-size:13.5px;color:var(--text-muted);line-height:1.6;}
+.ctoggle{width:100%;background:var(--bg4);border:1px solid var(--border2);border-radius:var(--rs);padding:9px 14px;text-align:left;cursor:pointer;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;color:var(--text-dim);letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;justify-content:space-between;transition:background .15s;margin-top:10px;}
+.ctoggle:hover{background:var(--bg3);}.ctoggle.open{border-radius:var(--rs) var(--rs) 0 0;border-bottom-color:transparent;color:var(--purple);}
+.ctoggle .arr{transition:transform .22s;}.ctoggle.open .arr{transform:rotate(180deg);}
+.cbody{display:none;border:1px solid var(--border2);border-top:none;border-radius:0 0 var(--rs) var(--rs);padding:1rem 1.2rem;background:var(--bg3);}
+.cbody.vis{display:block;}.cbody p,.cbody li{font-size:13.5px;color:var(--text-muted);line-height:1.65;}
+.cbody ul,.cbody ol{padding-left:18px;margin:6px 0;}.cbody li{margin-bottom:4px;}.cbody strong{color:var(--text);font-weight:500;}
+.verdict{display:inline-block;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;margin-bottom:10px;}
+.vok{background:var(--green-dim);color:var(--green);}.vnok{background:var(--red-dim);color:var(--red);}.vmix{background:var(--amber-dim);color:var(--amber);}
+.sep{height:1px;background:var(--border);margin:1.5rem 0;}
+.site-footer{border-top:1px solid var(--border);padding:1.2rem 2rem;text-align:center;font-size:12px;color:var(--text-dim);font-family:'Syne',sans-serif;}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="back-link" href="index.html">← Toutes les fiches</a>
+    <div class="header-label">Fiche 10 — Représentativité syndicale</div>
+    <h1 class="header-title">La représentativité syndicale</h1>
+    <p class="header-sub">7 critères cumulatifs · Logique électorale · RSS vs DS · Syndicats catégoriels</p>
+  </div>
+</header>
+<nav class="nav-bar"><div class="nav-inner">
+  <a class="nav-link active" href="#criteres">7 critères</a>
+  <a class="nav-link" href="#categoriel">Syndicats catégoriels</a>
+  <a class="nav-link" href="#rss-ds">RSS vs DS</a>
+  <a class="nav-link" href="#cas10">Cas pratique</a>
+</div></nav>
+<main class="main">
+
+<div class="fiche" id="criteres">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 10</span><div><h2>Les 7 critères cumulatifs</h2><p>Art. L.2121-1 C. trav. · Loi du 20 août 2008</p></div></div>
+  <div class="fiche-body">
+
+    <div class="section">
+      <div class="g2">
+        <div class="card gray"><h4>Avant 2008</h4><p>5 confédérations bénéficiaient d'une <strong>représentativité irréfragable</strong> fondée sur un critère patriotique issu de la Résistance.</p></div>
+        <div class="card purple"><h4>Loi du 20 août 2008</h4><p>Refondation sur une <strong>légitimité électorale ascendante</strong> : la représentativité s'acquiert par le vote des salariés.</p></div>
+      </div>
+      <div class="alert info"><span class="ai">⚖️</span><span><strong>Représentativité = pouvoir de négocier.</strong> Un syndicat représentatif peut signer des accords collectifs et désigner un DS. Sans représentativité : il peut exister et défendre, mais ne peut pas négocier officiellement.</span></div>
+    </div>
+
+    <div class="section">
+      <div class="alert warn" style="margin-bottom:14px;"><span class="ai">❗</span><div><strong>Cumulatifs = TOUS obligatoires.</strong> L'échec sur un seul critère suffit à exclure la représentativité.<br>
+      Critères 1–2–3 : appréciés <strong>strictement et séparément</strong> (chacun doit être parfaitement satisfait).<br>
+      Critères 4–5–6–7 : appréciés de manière <strong>globale</strong> par le juge, avec une certaine souplesse — mais l'audience reste indispensable en pratique.</div></div>
+
+      <p style="font-size:11px;font-weight:700;font-family:'Syne',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#4f8ef7;margin-bottom:10px;">Critères 1–3 — appréciation stricte et séparée</p>
+
+      <div class="num-c"><div class="num-b">1</div><div class="num-cnt">
+        <h4>Valeurs républicaines</h4>
+        <p>Ni discrimination, ni appel à la violence — dans les <strong>statuts ET dans les actes réels</strong> du syndicat (Cass. 25 janv. 2016 RATP : appréciation sur les agissements réels, pas seulement les statuts).</p>
+        <div class="alert warn" style="margin-top:6px;"><span class="ai">⚠️</span><div>Exemples d'exclusion : FNP (1998 – statuts discriminatoires) ; <strong>STC (2016 – corsisation des emplois = distinction fondée sur l'origine → invalide malgré 12 % d'audience)</strong> ; USGJ gilets jaunes (2024).</div></div>
+      </div></div>
+
+      <div class="num-c"><div class="num-b">2</div><div class="num-cnt">
+        <h4>Indépendance</h4>
+        <p>Vis-à-vis de l'employeur (pas de syndicat "jaune") et des partis politiques.</p>
+        <div class="alert info" style="margin-top:6px;"><span class="ai">ℹ️</span><span><strong>Obligation de neutralité de l'employeur :</strong> accès égal à l'intranet, locaux et informations pour tous. Interdiction de favoriser ou défavoriser un syndicat.</span></div>
+      </div></div>
+
+      <div class="num-c"><div class="num-b">3</div><div class="num-cnt">
+        <h4>Transparence financière</h4>
+        <p>Comptes publiés. Certification par expert-comptable obligatoire au-delà de <strong>153 000 € de ressources du syndicat</strong> (cotisations, subventions, dons — pas le CA de l'entreprise).</p>
+      </div></div>
+
+      <div class="sep"></div>
+      <p style="font-size:11px;font-weight:700;font-family:'Syne',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--purple);margin-bottom:10px;">Critères 4–7 — appréciation globale</p>
+
+      <div class="num-c"><div class="num-b">4</div><div class="num-cnt">
+        <h4>Ancienneté minimale de 2 ans</h4>
+        <p>Depuis le <strong>dépôt légal des statuts</strong> (pas l'immatriculation). Dans le champ professionnel ET géographique de la négociation.</p>
+        <div class="alert success" style="margin-top:6px;"><span class="ai">✅</span><span><strong>Affiliation :</strong> un syndicat peut hériter de l'ancienneté d'une structure plus ancienne à laquelle il s'affilie.</span></div>
+      </div></div>
+
+      <div class="num-c"><div class="num-b">5</div><div class="num-cnt">
+        <h4>Influence</h4>
+        <p>Activité et expérience réelles : tracts, négociations, mobilisation, présence dans l'entreprise. Critère peu exigeant en jurisprudence — rarement éliminatoire seul.</p>
+      </div></div>
+
+      <div class="num-c"><div class="num-b">6</div><div class="num-cnt">
+        <h4>Effectifs et cotisations</h4>
+        <p>Minimum <strong>2 adhérents</strong>. Preuves : bulletin de salaire + relevé bancaire. Seul le juge voit la liste complète (protection anti-représailles — l'un peut rester anonyme).</p>
+      </div></div>
+
+      <div class="num-c"><div class="num-b">7</div><div class="num-cnt">
+        <h4>Audience électorale <span class="bnew">CRITÈRE DÉTERMINANT</span></h4>
+        <p><strong>10 % des suffrages exprimés au 1er tour des élections du CSE</strong> dans l'entreprise — même si le quorum n'est pas atteint.<br>
+        <strong>8 %</strong> dans les branches professionnelles (BTP, banque, métallurgie, commerce…).</p>
+        <div class="alert warn" style="margin-top:6px;"><span class="ai">⚠️</span><span>Réévaluée tous les <strong>4 ans</strong>. Un syndicat peut perdre ou gagner sa représentativité à chaque cycle électoral. Sans 10 % → impossible d'être représentatif même si tous les autres critères sont satisfaits.</span></div>
+      </div></div>
+    </div>
+
+  </div>
+</div>
+
+<div class="fiche" id="categoriel">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 10</span><div><h2>Syndicats catégoriels — exception CFE-CGC</h2><p>Art. L.2122-2 · Dérogation stricte</p></div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="card purple"><h4>Problème</h4><p>Un syndicat représentant uniquement une catégorie (ex. cadres) ne peut pas atteindre 10 % sur l'ensemble de l'entreprise.</p></div>
+      <div class="card purple" style="margin-top:10px;">
+        <h4>Solution — dérogation légale stricte</h4>
+        <p>La CFE-CGC peut être représentative en présentant des candidats <strong>uniquement dans le collège des cadres</strong> et en y obtenant <strong>10 % des suffrages de ce seul collège</strong>.</p>
+        <div class="alert info" style="margin-top:8px;"><span class="ai">🧮</span><div><strong>Calcul :</strong> somme pondérée des pourcentages dans les collèges concernés.<br><em style="font-size:12px;opacity:.8;">Ex. : 40 cadres sur 200 salariés. CFE-CGC obtient 14 % dans le collège cadres → représentative pour les cadres.</em></div></div>
+        <div class="alert danger" style="margin-top:6px;"><span class="ai">🚫</span><span>Dérogation <strong>stricte et limitée</strong> — pas une règle générale. S'applique uniquement aux syndicats statutairement catégoriels.</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="fiche" id="rss-ds">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 10</span><div><h2>RSS vs DS</h2><p>Tableau comparatif · Logique de progression</p></div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="g2">
+        <div class="card amber">
+          <h4>RSS — Représentant de section syndicale</h4>
+          <p>Syndicat <strong>non représentatif</strong> (moins de 10 %).</p><br>
+          <ul><li>4 h de délégation / mois</li><li>1 seul mandat possible</li><li>Peut défendre les salariés</li><li>Prépare les prochaines élections</li></ul>
+          <div class="alert danger" style="margin-top:8px;"><span class="ai">🚫</span><span><strong>Ne peut pas :</strong> négocier, ni signer d'accords collectifs.</span></div>
+        </div>
+        <div class="card green">
+          <h4>DS — Délégué Syndical</h4>
+          <p>Syndicat <strong>représentatif</strong> (10 % atteints).</p><br>
+          <ul><li>Heures de délégation plus importantes</li><li>Interlocuteur légal de l'employeur</li><li>Négocie et signe des accords collectifs</li></ul>
+          <div class="alert success" style="margin-top:8px;"><span class="ai">✅</span><span>Plein pouvoir de négociation collective.</span></div>
+        </div>
+      </div>
+      <div class="kr amber"><span class="ki">🎯</span><div class="kt">RSS → tente d'atteindre 10 % aux prochaines élections → devient DS. S'il échoue, <strong>il perd son mandat</strong> et ne peut pas être redesigné avant les 6 mois précédant les élections suivantes.</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="cas" id="cas10">
+  <div class="cas-hd"><div class="cas-label">Cas pratique — Fiche 10</div><h3>Trois syndicats, trois situations</h3></div>
+  <div class="cas-body">
+    <p class="cas-ctx">Dans une entreprise de 400 salariés (350 ouvriers/employés, 50 cadres), trois syndicats se présentent aux élections du CSE. Analysez la représentativité de chacun.</p>
+
+    <div class="cas-item"><span class="cas-n">A</span><div class="cas-c">
+      <h4>Syndicat "Liberté Corse Travail" obtient 13 % des suffrages. Ses statuts prévoient une priorité d'embauche pour les résidents corses.</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vnok">Non représentatif</span>
+      <p>Malgré les 13 % d'audience (critère n°7 satisfait), le critère n°1 (valeurs républicaines) fait défaut. La priorité d'embauche fondée sur la résidence constitue une <strong>distinction fondée sur l'origine</strong>, contrevenant au principe d'égalité (Cass. 10 déc. 2016, STC). Les 7 critères sont cumulatifs : l'échec sur un seul exclut la représentativité.</p>
+      <p style="margin-top:8px;"><strong>Nuance importante :</strong> depuis Cass. 25 janv. 2016 (RATP), les valeurs républicaines s'apprécient sur les statuts <em>et</em> les agissements réels. Les statuts seuls suffisent ici à disqualifier le syndicat.</p></div>
+    </div></div>
+
+    <div class="cas-item"><span class="cas-n">B</span><div class="cas-c">
+      <h4>La CFE-CGC ne présente des candidats que dans le collège cadres et obtient 11 % des suffrages de ce collège (soit 2 % sur l'ensemble de l'entreprise).</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vok">Représentative pour les cadres</span>
+      <p>La CFE-CGC bénéficie de la dérogation de l'art. L.2122-2 : syndicat catégoriel statutaire, elle peut être représentative en obtenant <strong>10 % dans le seul collège des cadres</strong>. Ici 11 % → seuil atteint.</p>
+      <p style="margin-top:8px;">Les 2 % sur l'ensemble de l'entreprise sont sans incidence. La CFE-CGC peut désigner un DS et négocier des accords collectifs dans le périmètre de sa représentativité (les cadres).</p></div>
+    </div></div>
+
+    <div class="cas-item"><span class="cas-n">C</span><div class="cas-c">
+      <h4>Un syndicat nouvellement créé il y a 18 mois obtient 12 % des suffrages. Il n'est affilié à aucune confédération nationale.</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vmix">Non représentatif — ancienneté insuffisante</span>
+      <p>Le critère n°4 (ancienneté minimale de 2 ans depuis le dépôt légal des statuts) n'est pas rempli : 18 mois < 24 mois.</p>
+      <p style="margin-top:8px;">Sans affiliation à une confédération plus ancienne, il ne peut pas hériter d'une ancienneté supérieure. Les 12 % d'audience (critère n°7 satisfait) sont insuffisants car les 7 critères sont cumulatifs.</p>
+      <p style="margin-top:8px;"><strong>En revanche :</strong> s'il remplit les conditions minimales (valeurs républicaines, indépendance, 2 adhérents), il peut constituer une <strong>section syndicale</strong> et désigner un <strong>RSS</strong> — sans pouvoir négocier. Il pourra tenter d'atteindre la représentativité aux prochaines élections, dans 4 ans, sous réserve d'avoir alors 2 ans d'ancienneté.</p></div>
+    </div></div>
+
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">Dauphine — Relations Collectives de Travail 2025–2026 · Fiche 10 · <a href="index.html" style="color:var(--purple);text-decoration:none;">← Retour à l'accueil</a></footer>
+<script>
+function tog(btn){btn.classList.toggle('open');btn.nextElementSibling.classList.toggle('vis');}
+const links=document.querySelectorAll('.nav-link');
+const ids=['criteres','categoriel','rss-ds','cas10'];
+window.addEventListener('scroll',()=>{let a=0;ids.forEach((id,i)=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<=90)a=i;});links.forEach((l,i)=>l.classList.toggle('active',i===a));});
+</script>
+</body>
+</html>

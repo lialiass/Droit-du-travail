@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiche 14 — Les parties à la négociation collective</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#13141a;--bg2:#1a1c25;--bg3:#20222e;--bg4:#272a38;--surface:#1e2030;--border:#2e3148;--border2:#3a3f60;--text:#e8eaf0;--text-muted:#8b90a8;--text-dim:#5c6080;--blue:#4f8ef7;--blue-dim:#1e2d52;--green:#3ecf8e;--green-dim:#14352a;--red:#f16b6b;--red-dim:#3a1a1a;--amber:#f5a623;--amber-dim:#332312;--purple:#a78bfa;--purple-dim:#231d40;--teal:#22d3ee;--teal-dim:#0c2f38;--r:10px;--rl:14px;--rs:6px;}
+*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.7;}
+.site-header{background:linear-gradient(135deg,#0d0f1a 0%,#0a1a1a 55%,#0d2020 100%);border-bottom:1px solid var(--border);padding:2.5rem 2rem 2rem;position:relative;overflow:hidden;}
+.site-header::before{content:'';position:absolute;top:-60px;right:-40px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(34,211,238,.06) 0%,transparent 70%);}
+.header-inner{max-width:880px;margin:0 auto;position:relative;z-index:1;}
+.back-link{display:inline-flex;align-items:center;gap:6px;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);text-decoration:none;margin-bottom:14px;transition:color .2s;}.back-link:hover{color:var(--teal);}
+.header-label{font-family:'Syne',sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);opacity:.85;margin-bottom:8px;}
+.header-title{font-family:'Syne',sans-serif;font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:#fff;line-height:1.15;margin-bottom:6px;}
+.header-sub{font-size:13px;color:var(--text-muted);font-weight:300;}
+.nav-bar{background:rgba(19,20,26,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:0 2rem;position:sticky;top:0;z-index:100;}
+.nav-inner{max-width:880px;margin:0 auto;display:flex;overflow-x:auto;}
+.nav-link{font-family:'Syne',sans-serif;font-size:12px;font-weight:600;padding:13px 16px;color:var(--text-muted);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;transition:color .2s;}.nav-link:hover{color:var(--teal);}.nav-link.active{color:var(--teal);border-bottom-color:var(--teal);}
+.main{max-width:880px;margin:0 auto;padding:2.5rem 2rem 5rem;}
+.fiche{background:var(--surface);border-radius:var(--rl);border:1px solid var(--border);overflow:hidden;margin-bottom:2rem;}
+.fiche-hd{padding:1.4rem 2rem 1.2rem;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:1rem;background:var(--bg3);}
+.fiche-num{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:5px;white-space:nowrap;margin-top:3px;background:var(--teal);color:#051a1e;}
+.fiche-hd h2{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:3px;}
+.fiche-hd p{font-size:13px;color:var(--text-muted);font-weight:300;}
+.fiche-body{padding:2rem;}
+.section{margin-bottom:1.8rem;}.section:last-child{margin-bottom:0;}
+.st{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--border);}
+.card{border-radius:var(--r);padding:1rem 1.2rem;border:1px solid var(--border);margin-bottom:10px;background:var(--bg3);}
+.card.teal{background:var(--teal-dim);border-color:rgba(34,211,238,.25);}.card.teal h4{color:#6ee7f7;}
+.card.blue{background:var(--blue-dim);border-color:rgba(79,142,247,.25);}.card.blue h4{color:#9dbffa;}
+.card.green{background:var(--green-dim);border-color:rgba(62,207,142,.25);}.card.green h4{color:#7de8bd;}
+.card.red{background:var(--red-dim);border-color:rgba(241,107,107,.25);}.card.red h4{color:#f5a0a0;}
+.card.amber{background:var(--amber-dim);border-color:rgba(245,166,35,.25);}.card.amber h4{color:#f5c96a;}
+.card.purple{background:var(--purple-dim);border-color:rgba(167,139,250,.25);}.card.purple h4{color:#c4b5fd;}
+.card.gray{background:var(--bg4);border-color:var(--border2);}
+.card h4{font-family:'Syne',sans-serif;font-size:13.5px;font-weight:700;margin-bottom:7px;color:#fff;}
+.card p,.card li{font-size:13.5px;color:var(--text-muted);line-height:1.6;}
+.card ul,.card ol{padding-left:16px;}.card li{margin-bottom:3px;}
+.alert{display:flex;gap:10px;padding:10px 14px;border-radius:var(--rs);margin:10px 0;font-size:13px;line-height:1.6;}
+.alert .ai{font-size:14px;flex-shrink:0;margin-top:2px;}
+.alert.warn{background:var(--amber-dim);border-left:2px solid var(--amber);color:#f5c97a;}
+.alert.info{background:var(--blue-dim);border-left:2px solid #4f8ef7;color:#9dbffa;}
+.alert.success{background:var(--green-dim);border-left:2px solid var(--green);color:#7de8bd;}
+.alert.danger{background:var(--red-dim);border-left:2px solid var(--red);color:#f5a0a0;}
+.alert.teal{background:var(--teal-dim);border-left:2px solid var(--teal);color:#6ee7f7;}
+.alert strong{font-weight:500;color:inherit;}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;}
+@media(max-width:640px){.g2,.g3{grid-template-columns:1fr;}}
+.kr{background:var(--bg3);border:1px solid;border-radius:var(--r);padding:1rem 1.3rem;display:flex;gap:12px;align-items:flex-start;margin:12px 0;}
+.kr .ki{font-size:18px;flex-shrink:0;}.kr .kt{font-size:14px;color:var(--text);line-height:1.65;}
+.kr.teal{border-color:var(--teal);}.kr.teal .kt strong{color:var(--teal);}
+.kr.amber{border-color:var(--amber);}.kr.amber .kt strong{color:var(--amber);}
+.kr.red{border-color:var(--red);}.kr.red .kt strong{color:var(--red);}
+.kr.green{border-color:var(--green);}.kr.green .kt strong{color:var(--green);}
+.table-wrap{overflow-x:auto;border-radius:var(--r);border:1px solid var(--border);}
+table{width:100%;border-collapse:collapse;font-size:13px;}
+th{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--bg4);color:var(--text-dim);padding:9px 12px;text-align:left;border-bottom:1px solid var(--border);}
+td{padding:9px 12px;border-bottom:1px solid var(--border);vertical-align:top;color:var(--text-muted);font-size:13px;}
+tr:last-child td{border-bottom:none;}tr:hover td{background:var(--bg4);}
+.badge{display:inline-block;font-size:10px;font-weight:700;font-family:'Syne',sans-serif;padding:2px 8px;border-radius:20px;white-space:nowrap;}
+.bmaj{background:var(--teal-dim);color:var(--teal);border:1px solid rgba(34,211,238,.3);}
+.bref{background:var(--blue-dim);color:var(--blue);border:1px solid rgba(79,142,247,.3);}
+.bcse{background:var(--purple-dim);color:var(--purple);border:1px solid rgba(167,139,250,.3);}
+.bok{background:var(--green-dim);color:var(--green);border:1px solid rgba(62,207,142,.3);}
+.bnok{background:var(--red-dim);color:var(--red);border:1px solid rgba(241,107,107,.3);}
+.bwarn{background:var(--amber-dim);color:var(--amber);border:1px solid rgba(245,166,35,.3);}
+.bnew{font-size:10px;background:var(--amber-dim);color:var(--amber);border:1px solid rgba(245,166,35,.35);padding:1px 7px;border-radius:20px;font-weight:700;font-family:'Syne',sans-serif;margin-left:6px;vertical-align:middle;}
+
+/* DÉROGATOIRE GRID */
+.dero-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px;}
+@media(max-width:700px){.dero-grid{grid-template-columns:1fr;}}
+.dero-card{border-radius:var(--r);overflow:hidden;border:1px solid var(--border);}
+.dero-head{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;padding:10px 14px;text-align:center;line-height:1.4;}
+.dero-head.s1{background:rgba(62,207,142,.15);color:var(--green);border-bottom:1px solid rgba(62,207,142,.2);}
+.dero-head.s2{background:rgba(79,142,247,.15);color:var(--blue);border-bottom:1px solid rgba(79,142,247,.2);}
+.dero-head.s3{background:rgba(167,139,250,.15);color:var(--purple);border-bottom:1px solid rgba(167,139,250,.2);}
+.dero-body{padding:12px 14px;background:var(--bg3);}
+.dero-option{background:var(--bg4);border-radius:6px;padding:9px 11px;margin-bottom:8px;font-size:12.5px;color:var(--text-muted);line-height:1.55;}
+.dero-option:last-child{margin-bottom:0;}
+.dero-opt-label{font-family:'Syne',sans-serif;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px;color:var(--text-dim);}
+.dero-foot{padding:9px 14px;border-top:1px solid var(--border);font-family:'Syne',sans-serif;font-size:11px;font-weight:700;text-align:center;}
+.dero-foot.s1{color:var(--green);}.dero-foot.s2{color:var(--blue);}.dero-foot.s3{color:var(--purple);}
+
+/* CALCUL BOX */
+.calcul-box{background:var(--bg3);border:1px solid var(--border2);border-radius:var(--r);overflow:hidden;margin:12px 0;}
+.calcul-head{background:var(--bg4);padding:10px 14px;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);}
+.calcul-body{padding:12px 14px;}
+.calcul-row{display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px solid var(--border);font-size:13px;}
+.calcul-row:last-child{border-bottom:none;}
+.calcul-row .label{color:var(--text-muted);}
+.calcul-row .val{font-family:'Syne',sans-serif;font-weight:700;color:var(--text);}
+.calcul-row .val.accent{color:var(--red);}
+.calcul-result{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:rgba(34,211,238,.08);border-top:1px solid rgba(34,211,238,.2);}
+.calcul-result span:first-child{font-size:13px;color:var(--teal);}
+.calcul-result .val{font-family:'Syne',sans-serif;font-weight:700;font-size:14px;color:var(--teal);}
+
+/* CAS PRATIQUE */
+.cas{background:var(--surface);border-radius:var(--rl);border:1px solid var(--border);overflow:hidden;margin-bottom:1.5rem;}
+.cas-hd{background:linear-gradient(135deg,#0d0f1a,#151a32);border-bottom:1px solid var(--border);padding:1.4rem 2rem;}
+.cas-label{font-family:'Syne',sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--purple);margin-bottom:5px;}
+.cas-hd h3{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;color:#fff;}
+.cas-body{padding:1.75rem 2rem;}
+.cas-ctx{font-size:13.5px;color:var(--text-muted);margin-bottom:1.4rem;line-height:1.65;background:var(--bg4);border-radius:var(--rs);padding:12px 14px;border-left:2px solid var(--purple);}
+.cas-item{display:flex;gap:12px;margin-bottom:1.4rem;}.cas-item:last-child{margin-bottom:0;}
+.cas-n{width:26px;height:26px;background:var(--purple-dim);border:1px solid rgba(167,139,250,.4);color:var(--purple);border-radius:50%;font-family:'Syne',sans-serif;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+.cas-c{flex:1;}.cas-c h4{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;margin-bottom:6px;color:#dde0f0;}
+.cas-c p{font-size:13.5px;color:var(--text-muted);line-height:1.6;}
+.ctoggle{width:100%;background:var(--bg4);border:1px solid var(--border2);border-radius:var(--rs);padding:9px 14px;text-align:left;cursor:pointer;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;color:var(--text-dim);letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;justify-content:space-between;transition:background .15s;margin-top:10px;}
+.ctoggle:hover{background:var(--bg3);}.ctoggle.open{border-radius:var(--rs) var(--rs) 0 0;border-bottom-color:transparent;color:var(--purple);}
+.ctoggle .arr{transition:transform .22s;}.ctoggle.open .arr{transform:rotate(180deg);}
+.cbody{display:none;border:1px solid var(--border2);border-top:none;border-radius:0 0 var(--rs) var(--rs);padding:1rem 1.2rem;background:var(--bg3);}
+.cbody.vis{display:block;}.cbody p,.cbody li{font-size:13.5px;color:var(--text-muted);line-height:1.65;}
+.cbody ul,.cbody ol{padding-left:18px;margin:6px 0;}.cbody li{margin-bottom:4px;}.cbody strong{color:var(--text);font-weight:500;}
+.verdict{display:inline-block;font-family:'Syne',sans-serif;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;margin-bottom:10px;}
+.vok{background:var(--green-dim);color:var(--green);}.vnok{background:var(--red-dim);color:var(--red);}.vmix{background:var(--amber-dim);color:var(--amber);}
+.sep{height:1px;background:var(--border);margin:1.5rem 0;}
+.site-footer{border-top:1px solid var(--border);padding:1.2rem 2rem;text-align:center;font-size:12px;color:var(--text-dim);font-family:'Syne',sans-serif;}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="back-link" href="index.html">← Toutes les fiches</a>
+    <div class="header-label">Fiche 14 — Parties à la négociation</div>
+    <h1 class="header-title">Les parties à la négociation collective</h1>
+    <p class="header-sub">Avec DS · Sans DS · Conseil d'entreprise · Règle des 50 % · Loyauté</p>
+  </div>
+</header>
+
+<nav class="nav-bar"><div class="nav-inner">
+  <a class="nav-link active" href="#avec-ds">Avec DS</a>
+  <a class="nav-link" href="#conseil">Conseil d'entreprise</a>
+  <a class="nav-link" href="#sans-ds">Sans DS</a>
+  <a class="nav-link" href="#validite">Règle des 50 %</a>
+  <a class="nav-link" href="#loyaute">Loyauté</a>
+  <a class="nav-link" href="#cas14">Cas pratique</a>
+</div></nav>
+
+<main class="main">
+
+<!-- ══ AVEC DS ══ -->
+<div class="fiche" id="avec-ds">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 14</span><div>
+    <h2>Entreprises avec délégué syndical</h2>
+    <p>Règle principale · Délégation syndicale</p>
+  </div></div>
+  <div class="fiche-body">
+
+    <div class="section">
+      <div class="kr teal"><span class="ki">🏛️</span><div class="kt">Dans les entreprises avec au moins un DS, les DS sont les <strong>seuls à pouvoir négocier les accords collectifs</strong>. Tous les DS de tous les syndicats représentatifs doivent être conviés — aucune sélection possible. L'omission d'un syndicat représentatif vicie la procédure et peut entraîner la <strong>nullité de l'accord conclu</strong>.</div></div>
+
+      <div class="alert danger" style="margin-top:10px;"><span class="ai">🚫</span><span>Un DS nommé par un syndicat <strong>non représentatif</strong> ne peut pas négocier d'accord collectif — il dispose seulement des prérogatives du RSS.</span></div>
+    </div>
+
+    <div class="section">
+      <div class="st">Composition de la délégation syndicale</div>
+      <div class="card teal">
+        <h4>Règles de composition</h4>
+        <ul>
+          <li>La délégation comprend le DS, ou <strong>au moins deux DS</strong> en cas de pluralité dans l'entreprise</li>
+          <li>Chaque organisation peut compléter avec des <strong>salariés de l'entreprise</strong>, dont le nombre est fixé par accord entre l'employeur et toutes les organisations</li>
+          <li><strong>À défaut d'accord</strong> sur ce nombre : au plus égal au nombre de DS de la délégation</li>
+          <li>Exception — <strong>entreprise avec un seul DS</strong> : le nombre complémentaire peut être porté à <strong>2 salariés</strong></li>
+        </ul>
+        <div class="alert info" style="margin-top:8px;"><span class="ai">💡</span><span><em>Exemple type :</em> 1 DS par syndicat représentatif → chaque syndicat = son DS + jusqu'à 2 salariés complémentaires (en l'absence d'accord).</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ CONSEIL D'ENTREPRISE ══ -->
+<div class="fiche" id="conseil">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 14</span><div>
+    <h2>Le Conseil d'entreprise</h2>
+    <p>Fusion CSE + DS · Instance unique</p>
+  </div></div>
+  <div class="fiche-body">
+    <div class="section">
+      <div class="g2">
+        <div class="card teal">
+          <h4>Qu'est-ce que c'est ?</h4>
+          <p>Instance <strong>fusionnant le CSE et le DS</strong>. Cumule les pouvoirs de consultation (CSE) et de négociation (DS) dans une seule structure.</p>
+          <ul style="margin-top:8px;">
+            <li>Mis en place par <strong>accord collectif</strong></li>
+            <li>L'accord constitutif précise : composition, heures de délégation, thèmes de négociation</li>
+          </ul>
+        </div>
+        <div class="card green">
+          <h4>Conditions de validité d'un accord</h4>
+          <p>Un accord conclu par le Conseil d'entreprise est valide s'il est signé par la <strong>majorité de ses membres</strong> ou par <strong>un membre représentatif</strong>.</p>
+          <div class="alert success" style="margin-top:8px;"><span class="ai">✅</span><span>Simplifie la gouvernance sociale en centralisant consultation et négociation. Accélère les processus dans les entreprises avec des relations sociales matures.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ SANS DS ══ -->
+<div class="fiche" id="sans-ds">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 14</span><div>
+    <h2>Entreprises sans délégué syndical</h2>
+    <p>Voies dérogatoires selon l'effectif · Ordre de priorité</p>
+  </div></div>
+  <div class="fiche-body">
+
+    <div class="section">
+      <div class="dero-grid">
+
+        <div class="dero-card">
+          <div class="dero-head s1">&lt; 11 salariés<br><span style="font-size:10px;font-weight:400;">(ou 11-20 sans CSE)</span></div>
+          <div class="dero-body">
+            <div class="dero-option">
+              <div class="dero-opt-label">Seule voie</div>
+              L'employeur élabore lui-même un projet d'accord et le soumet aux salariés. Délai obligatoire de <strong>15 jours</strong> entre communication du projet (+ note explicative) et vote.
+            </div>
+          </div>
+          <div class="dero-foot s1">✓ 2/3 du personnel</div>
+        </div>
+
+        <div class="dero-card">
+          <div class="dero-head s2">11 à 49 salariés<br><span style="font-size:10px;font-weight:400;">(ou 21-49 sans CSE)</span></div>
+          <div class="dero-body">
+            <div class="dero-option">
+              <div class="dero-opt-label">Option A</div>
+              Salarié(s) <strong>mandaté(s)</strong> par un syndicat représentatif de branche ou interprofessionnel → accord soumis à référendum salariés
+            </div>
+            <div class="dero-option">
+              <div class="dero-opt-label">Option B — si CSE présent</div>
+              Membre(s) du <strong>CSE sans mandat syndical</strong> → validité par vote des membres du CSE
+            </div>
+          </div>
+          <div class="dero-foot s2">✓ Majorité des suffrages</div>
+        </div>
+
+        <div class="dero-card">
+          <div class="dero-head s3">≥ 50 salariés</div>
+          <div class="dero-body">
+            <div class="dero-option">
+              <div class="dero-opt-label">Option 1 — en priorité</div>
+              Membre CSE <strong>mandaté</strong> par un syndicat → accord soumis à référendum salariés
+            </div>
+            <div class="dero-option">
+              <div class="dero-opt-label">Option 2 — après 1 mois sans mandat</div>
+              Membre CSE <strong>sans mandat</strong> → accords limités aux matières requérant expressément un accord collectif → validité par vote CSE
+            </div>
+            <div class="dero-option">
+              <div class="dero-opt-label">Option 3 — sans CSE ou refus</div>
+              Salarié(s) <strong>mandaté(s)</strong> par syndicat de branche ou interprofessionnel → accord soumis à référendum salariés
+            </div>
+          </div>
+          <div class="dero-foot s3">✓ Majorité des suffrages</div>
+        </div>
+
+      </div>
+
+      <div class="alert warn"><span class="ai">⚠️</span><div>
+        <strong>Ordre de priorité pour les ≥ 50 salariés :</strong> les trois options sont <em>hiérarchisées</em>, pas librement alternatives. Il faut d'abord tenter l'option 1 (CSE mandaté). Si au bout d'<strong>un mois</strong> aucun membre du CSE n'a été mandaté, l'option 2 devient possible. L'option 3 n'est accessible qu'en l'absence de CSE ou si aucun membre ne souhaite négocier.
+      </div></div>
+      <div class="alert info" style="margin-top:6px;"><span class="ai">ℹ️</span><span><strong>Option 2 — portée limitée :</strong> la négociation avec le CSE sans mandat ne peut porter que sur des accords dont la mise en œuvre est <em>expressément subordonnée par la loi à un accord collectif</em>. Elle ne permet pas de négocier librement sur n'importe quel sujet.</span></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ VALIDITÉ 50 % ══ -->
+<div class="fiche" id="validite">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 14</span><div>
+    <h2>Conditions de validité — la règle des 50 %</h2>
+    <p>Ordonnances Macron 2017 · Mécanisme de rattrapage</p>
+  </div></div>
+  <div class="fiche-body">
+
+    <div class="section">
+      <div class="kr teal"><span class="ki">🗳️</span><div class="kt"><strong>Règle de droit commun :</strong> un accord signé par des DS est valide si les syndicats signataires ont obtenu au total <strong>≥ 50 % des suffrages exprimés</strong> au 1er tour des élections CSE. En dessous de ce seuil, l'accord est nul.</div></div>
+
+      <div class="st" style="margin-top:1.5rem;">Tableau récapitulatif par contexte</div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Contexte</th><th>Condition de validité</th><th>Mode</th></tr></thead>
+        <tbody>
+          <tr><td>DS — règle de droit commun</td><td>Syndicats signataires ≥ <strong>50 %</strong> des suffrages exprimés au 1er tour CSE</td><td><span class="badge bmaj">Signature DS</span></td></tr>
+          <tr><td>DS minoritaires (30–49 %) → référendum</td><td>Accord signé à 30-49 % + approbation référendum à la <strong>majorité des suffrages</strong></td><td><span class="badge bref">Référendum</span></td></tr>
+          <tr><td>&lt; 11 sal. — projet employeur</td><td><strong>2/3 du personnel</strong></td><td><span class="badge bref">Vote direct</span></td></tr>
+          <tr><td>11-49 sal. — salarié mandaté</td><td><strong>Majorité des suffrages exprimés</strong> (référendum)</td><td><span class="badge bref">Référendum</span></td></tr>
+          <tr><td>11-49 sal. — CSE sans mandat</td><td>Membres CSE représentant la <strong>majorité des suffrages</strong> aux élections CSE</td><td><span class="badge bcse">Vote CSE</span></td></tr>
+          <tr><td>≥ 50 sal. — CSE mandaté (option 1)</td><td><strong>Majorité des suffrages exprimés</strong> (référendum)</td><td><span class="badge bref">Référendum</span></td></tr>
+          <tr><td>≥ 50 sal. — CSE sans mandat (option 2)</td><td>Membres CSE représentant la <strong>majorité des suffrages</strong> aux élections CSE</td><td><span class="badge bcse">Vote CSE</span></td></tr>
+          <tr><td>≥ 50 sal. — salarié mandaté (option 3)</td><td><strong>Majorité des suffrages exprimés</strong> (référendum)</td><td><span class="badge bref">Référendum</span></td></tr>
+          <tr><td>Conseil d'entreprise</td><td><strong>Majorité des membres</strong> ou un membre représentatif</td><td><span class="badge bcse">Vote interne</span></td></tr>
+        </tbody>
+      </table></div>
+    </div>
+
+    <div class="section">
+      <div class="st">Exemple de calcul — Man vs Fac (55 inscrits)</div>
+      <div class="calcul-box">
+        <div class="calcul-head">Répartition des suffrages — 1er tour CSE</div>
+        <div class="calcul-body">
+          <div class="calcul-row"><span class="label">Inscrits</span><span class="val">55</span></div>
+          <div class="calcul-row"><span class="label">Votants</span><span class="val">36</span></div>
+          <div class="calcul-row"><span class="label">Bulletins blancs (exclus du calcul)</span><span class="val accent">−4</span></div>
+          <div class="calcul-row"><span class="label">Suffrages valablement exprimés</span><span class="val">32</span></div>
+          <div class="calcul-row"><span class="label">CGT</span><span class="val">20 → 62,5 %</span></div>
+          <div class="calcul-row"><span class="label">CFDT</span><span class="val">9 → 28,1 %</span></div>
+          <div class="calcul-row"><span class="label">UNSA</span><span class="val">3 → 9,4 %</span></div>
+        </div>
+        <div class="calcul-result"><span>Seuil de validité (50 % des suffrages exprimés)</span><span class="val">16 voix minimum</span></div>
+      </div>
+      <div class="alert danger" style="margin-top:8px;"><span class="ai">❗</span><span>La CFDT seule (9 voix = 28,1 %) est sous le seuil de 50 %. Un accord signé uniquement par la CFDT est <strong>nul</strong>. Seule la CGT (62,5 %) dépasse le seuil à elle seule, ou la coalition CGT + CFDT (90,6 %).</span></div>
+    </div>
+
+    <div class="section">
+      <div class="st">Mécanisme de rattrapage — accord minoritaire (30–49 %)</div>
+      <div class="card blue">
+        <h4>Référendum d'entreprise</h4>
+        <p>Si des syndicats représentant entre <strong>30 % et 49 %</strong> des suffrages exprimés signent un accord, ils peuvent demander l'organisation d'un <strong>référendum d'entreprise</strong> dans un délai d'<strong>un mois</strong>. Si la majorité des salariés l'approuve, l'accord devient valide.</p>
+        <div class="alert warn" style="margin-top:8px;"><span class="ai">⚠️</span><span>Ce mécanisme ne s'applique pas si un syndicat <strong>majoritaire (≥ 50 %)</strong> s'oppose expressément au référendum.</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ LOYAUTÉ ══ -->
+<div class="fiche" id="loyaute">
+  <div class="fiche-hd"><span class="fiche-num">Fiche 14</span><div>
+    <h2>Déroulement et loyauté de la négociation</h2>
+    <p>Obligations · Interdictions · Issue de la négociation</p>
+  </div></div>
+  <div class="fiche-body">
+
+    <div class="section">
+      <div class="g2">
+        <div class="card teal">
+          <h4>Obligations de l'employeur</h4>
+          <ul>
+            <li>Inviter <strong>tous les syndicats représentatifs</strong> sans exception</li>
+            <li>Fournir les mêmes informations à tous (accès à la <strong>BDESE</strong>)</li>
+            <li>Traiter tous les syndicats sur un <strong>pied d'égalité</strong></li>
+            <li>Répondre aux propositions et justifier ses positions</li>
+          </ul>
+        </div>
+        <div class="card red">
+          <h4>Interdictions absolues</h4>
+          <ul>
+            <li>Exclure un syndicat représentatif → nullité de l'accord</li>
+            <li>Organiser une réunion en l'absence délibérée d'un syndicat convoqué → nullité</li>
+            <li>Proposer un avantage (voyage, prime…) en échange d'une signature → <strong>corruption + atteinte à l'indépendance syndicale</strong> → nullité + risque pénal</li>
+            <li>Favoriser un syndicat par des avantages systématiques → syndicat "fantoche" → nullité des accords + discrimination syndicale</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="st">Issue de la négociation — deux cas</div>
+      <div class="g2">
+        <div class="card green">
+          <h4>Accord signé</h4>
+          <p>Aux conditions de majorité applicables (selon le contexte). L'accord entre en vigueur selon les règles de dépôt et de publicité.</p>
+        </div>
+        <div class="card amber">
+          <h4>Procès-verbal de désaccord</h4>
+          <p>Établi en cas d'échec. Consigne les <strong>dernières propositions</strong> de chaque partie et les mesures que l'employeur entend appliquer unilatéralement. <strong>Indispensable</strong> pour permettre toute décision unilatérale ultérieure.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ CAS PRATIQUE ══ -->
+<div class="cas" id="cas14">
+  <div class="cas-hd"><div class="cas-label">Cas pratique — Fiche 14</div><h3>Fort Boyard · Man vs Fac · CCA24</h3></div>
+  <div class="cas-body">
+    <p class="cas-ctx">Trois situations indépendantes mettant en jeu les parties à la négociation et les conditions de validité des accords.</p>
+
+    <!-- FORT BOYARD -->
+    <p style="font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:12px;">Situation 1 — Fort Boyard Compagnie (13 salariés)</p>
+
+    <div class="cas-item"><span class="cas-n">A</span><div class="cas-c">
+      <h4>Activité saisonnière, pas de DS, CSE disparu (l'unique membre est hors course). Le dirigeant veut un accord d'annualisation du temps de travail. Quel mécanisme utiliser ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vmix">Voie dérogatoire — 11 à 49 salariés</span>
+      <p>13 salariés → fourchette <strong>11 à 49 salariés</strong>. Pas de DS, pas de CSE.</p>
+      <p style="margin-top:8px;"><strong>Option A (recommandée) — salarié mandaté :</strong> contacter un syndicat représentatif de la branche (audiovisuel / spectacle) pour mandater un salarié volontaire. Négocier l'accord d'annualisation avec lui, puis organiser un référendum auprès des 13 salariés. La <strong>majorité des suffrages exprimés</strong> valide l'accord.</p>
+      <p style="margin-top:8px;"><strong>Option B — CSE sans mandat :</strong> non applicable — le CSE a disparu. Il faudrait d'abord organiser de nouvelles élections CSE (obligation légale dès 11 salariés).</p>
+      <p style="margin-top:8px;"><strong>La voie &lt; 11 salariés (projet direct + 2/3) :</strong> non applicable — 13 salariés dépassent le seuil.</p>
+      <p style="margin-top:8px;"><strong>Point de vigilance :</strong> sans accord collectif valide, l'annualisation est impossible. L'employeur reste soumis au décompte hebdomadaire des heures supplémentaires au-delà de 35h.</p></div>
+    </div></div>
+
+    <div class="sep"></div>
+
+    <!-- MAN VS FAC -->
+    <p style="font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:12px;">Situation 2 — Man vs Fac (55 sal. · CGT 62,5 % · CFDT 28,1 % · UNSA 9,4 %)</p>
+
+    <div class="cas-item"><span class="cas-n">B</span><div class="cas-c">
+      <h4>La réunion de négociation a été organisée pendant l'absence du DS CGT (en déplacement professionnel à Mulhouse). La CFDT a signé l'accord. L'employeur a offert un voyage à Tahiti au DS CFDT en échange de sa signature. L'accord est-il valide ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vnok">Triple nullité</span>
+      <p><strong>Vice n°1 — Défaut de majorité :</strong> la CFDT représente 28,1 % des suffrages exprimés, soit en dessous du seuil de 50 %. Un accord signé par la seule CFDT est nul faute de majorité.</p>
+      <p style="margin-top:8px;"><strong>Vice n°2 — Violation de la loyauté :</strong> organiser délibérément la réunion pendant l'absence du DS CGT revient à exclure de fait un syndicat représentatif. Cela vicie la procédure et entraîne la nullité de l'accord, indépendamment de la question de majorité.</p>
+      <p style="margin-top:8px;"><strong>Vice n°3 — Corruption :</strong> proposer un voyage à Tahiti en échange d'une signature constitue une <em>atteinte à l'indépendance syndicale</em> et une tentative de corruption (C. pén.). L'accord est nul. L'employeur s'expose à des poursuites pénales.</p>
+      <p style="margin-top:8px;"><strong>Conséquences supplémentaires :</strong> la CGT peut agir au TJ pour atteinte à ses droits syndicaux, discrimination syndicale et obtenir des D&amp;I pour préjudice à l'intérêt collectif.</p></div>
+    </div></div>
+
+    <div class="sep"></div>
+
+    <!-- CCA24 -->
+    <p style="font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:12px;">Situation 3 — CCA24 (60 sal. · DS GGT · DS CV · RSS Écolo)</p>
+
+    <div class="cas-item"><span class="cas-n">C</span><div class="cas-c">
+      <h4>Sur 47 suffrages exprimés : CV = 29 voix (61,7 %) · GGT = 17 voix (36,2 %) · Écolo = 1 voix (2,1 %). La direction veut signer un accord. Quelles sont les possibilités ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vmix">Analyse par syndicat</span>
+      <p><strong>Représentativité :</strong> la CV (61,7 %) et la GGT (36,2 %) sont représentatives (seuil ≥ 10 %). Le syndicat Écolo (2,1 %) n'est pas représentatif — son RSS ne peut pas négocier d'accord collectif.</p>
+      <ul style="margin-top:8px;">
+        <li><strong>CV seule (61,7 %) :</strong> dépasse le seuil de 50 % → accord valide avec sa seule signature ✓</li>
+        <li><strong>GGT seule (36,2 %) :</strong> sous le seuil de 50 % → accord invalide seul ✗</li>
+        <li><strong>GGT + CV ensemble (97,9 %) :</strong> valide ✓</li>
+        <li><strong>GGT seule + référendum :</strong> 36,2 % est entre 30 % et 49 % → la GGT peut demander un référendum dans le mois. Si approuvé par la majorité des salariés, l'accord est valide — sauf si la CV s'y oppose expressément.</li>
+      </ul></div>
+    </div></div>
+
+    <div class="cas-item"><span class="cas-n">D</span><div class="cas-c">
+      <h4>L'employeur envisage de promettre une augmentation personnelle au DS GGT en échange de sa signature, et accorde systématiquement des avantages aux membres du syndicat CV pour récompenser leur "attitude constructive". Risques juridiques ?</h4>
+      <button class="ctoggle" onclick="tog(this)">Voir la correction <span class="arr">▾</span></button>
+      <div class="cbody"><span class="verdict vnok">Deux illégalités graves</span>
+      <p><strong>1. Promesse d'augmentation au DS GGT :</strong> promettre un avantage personnel à un DS en échange de sa signature = <em>corruption</em> (C. pén.) + <em>atteinte à l'indépendance syndicale</em>. L'accord conclu dans ces conditions est nul. Les deux parties (employeur + DS) s'exposent à des poursuites pénales.</p>
+      <p style="margin-top:8px;"><strong>2. Avantages systématiques aux membres du CV :</strong> accorder des augmentations aux membres d'un syndicat pour récompenser leur comportement "constructif" finance indirectement ce syndicat et porte atteinte à son indépendance. C'est la création d'un syndicat "jaune" (art. L2141-5 C. trav.). Cela entraîne : nullité possible de la représentativité du DS CV, nullité de tous les accords signés par lui, et action possible de la GGT pour discrimination syndicale.</p></div>
+    </div></div>
+
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">Dauphine — Relations Collectives de Travail 2025–2026 · Fiche 14 · <a href="index.html" style="color:var(--teal);text-decoration:none;">← Retour à l'accueil</a></footer>
+<script>
+function tog(btn){btn.classList.toggle('open');btn.nextElementSibling.classList.toggle('vis');}
+const links=document.querySelectorAll('.nav-link');
+const ids=['avec-ds','conseil','sans-ds','validite','loyaute','cas14'];
+window.addEventListener('scroll',()=>{let a=0;ids.forEach((id,i)=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<=90)a=i;});links.forEach((l,i)=>l.classList.toggle('active',i===a));});
+</script>
+</body>
+</html>
